@@ -1,20 +1,20 @@
-# 🏠 roughkyo (YangPhago) GitHub Home
+# roughkyo (YangPhago) GitHub Home
 
 > **roughkyo의 Public 저장소 허브** — 교육 현장 자동화, AI 에이전트 스킬, 웹/앱 프로젝트, 수업 실습 도구, 시뮬레이션을 분야별로 정리한 인덱스 저장소입니다.  
 > *A curated hub of public repositories by **roughkyo (YangPhago)** — organized across AI Agent Skills, Projects, Education, Simulation, Research, and Practice.*
 
 ---
 
-## 📌 분야별 바로가기 (Categories)
+## 분야별 바로가기 (Categories)
 
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
-| [🤖 Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 5 |
-| [🚀 Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 15 |
-| [🎓 Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 6 |
-| [🌐 Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
-| [🔬 Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
-| [🧪 Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
+| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 5 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 15 |
+| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 6 |
+| [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
+| [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
+| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
 > **기준일 / Updated:** 2026-11-14 · 공개(`Public`) 저장소 기준 총 **36개** 분류 (`home`, 프로필 설정 저장소 제외)
 
@@ -22,7 +22,7 @@
 
 <a id="cat-skill-mcp-agent"></a>
 
-## 🤖 Skill & MCP & Agent
+## Skill & MCP & Agent
 
 Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라이드·모션그래픽 등을 제작하는 스킬 및 플러그인 패키지입니다.  
 *Reusable AI agent skills, plugins, and automation toolkits for document authoring, presentations, and motion graphics.*
@@ -39,7 +39,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 <a id="cat-project"></a>
 
-## 🚀 Project
+## Project
 
 학교 행정·수업 지원, 업무 포털, AI 자동화 도구, 데스크톱/모바일 앱 등 실제 활용을 목표로 개발한 프로젝트 모음입니다.  
 *Production-oriented applications, school workflow portals, desktop/mobile apps, and AI-powered utilities.*
@@ -66,7 +66,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 <a id="cat-education"></a>
 
-## 🎓 Education
+## Education
 
 수업 및 학생 자습에 활용하기 위해 만든 인터랙티브 AI 개념 학습 시뮬레이터, 웹 실습 Lab, 그리고 머신러닝 실습용 데이터셋 저장소입니다.  
 *Interactive AI/ML learning labs, conceptual explainers for students, and datasets for classroom practice.*
@@ -84,7 +84,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 <a id="cat-simulation"></a>
 
-## 🌐 Simulation
+## Simulation
 
 사회·도시 현상 등을 에이전트 기반 모형(ABM) 및 수치 모델로 구현하는 시뮬레이션 저장소입니다.  
 *Agent-based modeling (ABM) and computational simulation repositories.*
@@ -97,18 +97,18 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 <a id="cat-research"></a>
 
-## 🔬 Research
+## Research
 
 연구 논문, 실험 코드, 정량 분석 아카이브를 위한 공간입니다.  
 *Repositories for formal research, experiments, and reproducible scientific analyses.*
 
-> 🚧 **현재 공개(Public) 연구 저장소는 준비 중입니다.** *(Public research repositories coming soon.)*
+> **현재 공개(Public) 연구 저장소는 준비 중입니다.** *(Public research repositories coming soon.)*
 
 ---
 
 <a id="cat-practice-etc"></a>
 
-## 🧪 Practice & Etc
+## Practice & Etc
 
 기초 웹/프레임워크 학습 연습, 토이 테스트, 그리고 외부 저장소를 참고용으로 Fork한 아카이브입니다.  
 *Learning exercises, prototypes, and forked reference repositories.*
