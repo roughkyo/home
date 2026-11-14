@@ -1,0 +1,132 @@
+# 🏠 roughkyo (YangPhago) GitHub Home
+
+> **roughkyo의 Public 저장소 허브** — 교육 현장 자동화, AI 에이전트 스킬, 웹/앱 프로젝트, 수업 실습 도구, 시뮬레이션을 분야별로 정리한 인덱스 저장소입니다.  
+> *A curated hub of public repositories by **roughkyo (YangPhago)** — organized across AI Agent Skills, Projects, Education, Simulation, Research, and Practice.*
+
+---
+
+## 📌 분야별 바로가기 (Categories)
+
+| 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
+|---|---|---:|
+| [🤖 Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 5 |
+| [🚀 Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 15 |
+| [🎓 Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 6 |
+| [🌐 Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
+| [🔬 Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
+| [🧪 Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
+
+> **기준일 / Updated:** 2026-11-14 · 공개(`Public`) 저장소 기준 총 **36개** 분류 (`home`, 프로필 설정 저장소 제외)
+
+---
+
+<a id="cat-skill-mcp-agent"></a>
+
+## 🤖 Skill & MCP & Agent
+
+Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라이드·모션그래픽 등을 제작하는 스킬 및 플러그인 패키지입니다.  
+*Reusable AI agent skills, plugins, and automation toolkits for document authoring, presentations, and motion graphics.*
+
+| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) |
+|---|---|---|
+| [math_exam_hwpx](https://github.com/roughkyo/math_exam_hwpx) | Python · HWPX | 수능형 수학 문항을 일반 텍스트와 한글 네이티브 수식 개체로 분리해 변환·교정·변형 출제하는 AI 에이전트 스킬 패키지<br><sub>*AI agent skill package for authoring and converting Korean math exam items into native HWPX equations.*</sub> |
+| [pptx_Agent](https://github.com/roughkyo/pptx_Agent) | Python · Gemini | 원고(PDF/DOCX/MD/주제)를 기반으로 도형·텍스트 편집이 가능한 네이티브 PowerPoint(`.pptx`)를 제작하는 AI 에이전트 스킬 (`ppt-master` 학교 업무 커스터마이즈)<br><sub>*Agent skill for generating editable native PowerPoint decks from source documents.*</sub> |
+| [text-motion](https://github.com/roughkyo/text-motion) | Python · FFmpeg | 원본 샘플 영상·문서 소스를 바탕으로 스토리보드와 배경 음악을 구성해 텍스트 모션그래픽 MP4를 제작하는 스킬<br><sub>*Skill for producing sample-based text motion-graphic MP4 videos with storyboards and music.*</sub> |
+| [Motion_Agent_all](https://github.com/roughkyo/Motion_Agent_all) | HTML · Python · Playwright | 수업 자료(PDF/PPTX/DOCX)에서 핵심 문구를 추출해 음악 비트에 맞춘 30초 키네틱 타이포그래피 영상(MP4)을 생성하는 Claude Code 플러그인<br><sub>*Claude Code plugin turning lesson materials into 30s kinetic typography videos.*</sub> |
+| [hwpx26up](https://github.com/roughkyo/hwpx26up) | Python · HWPX | 한글(`.hwpx`) 공문·보고서·계획서·학생 활동지를 원본 표·테두리 서식을 유지한 채 내용만 채워 생성하는 Claude 스킬<br><sub>*Claude skill that fills official HWPX document and worksheet templates while preserving formatting.*</sub> |
+
+---
+
+<a id="cat-project"></a>
+
+## 🚀 Project
+
+학교 행정·수업 지원, 업무 포털, AI 자동화 도구, 데스크톱/모바일 앱 등 실제 활용을 목표로 개발한 프로젝트 모음입니다.  
+*Production-oriented applications, school workflow portals, desktop/mobile apps, and AI-powered utilities.*
+
+| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) | 링크 (Links) |
+|---|---|---|---|
+| [koreacut](https://github.com/roughkyo/koreacut) | Electron · TypeScript · FFmpeg | Electron ASAR 정적 분석을 바탕으로 ReaCut을 한국어로 재구현한 Windows용 오프라인 멀티트랙 영상 편집기<br><sub>*Offline Korean video editor for Windows built with Electron and FFmpeg.*</sub> | — |
+| [minwonshield_Android](https://github.com/roughkyo/minwonshield_Android) | Kotlin · Android · Apps Script | 통화 녹음을 Gemini로 전사·분석해 Google Sheets 상담 이력을 기록하고 Google 주소록과 연동하는 민원 상담 기록 자동화 프로젝트<br><sub>*Android & Apps Script pipeline analyzing call recordings with Gemini into Google Sheets.*</sub> | [시리즈1](https://yangphago.oopy.io/3e862b09-b72b-802b-8f94-c441d177a333) · [시리즈2](https://yangphago.oopy.io/3e962b09-b72b-8009-92e4-dcafe57c6d11) |
+| [AutoCalender](https://github.com/roughkyo/AutoCalender) | TypeScript · React · Gemini | 학사력 PDF 파일에서 일정을 자동 추출하여 Google Calendar에 동기화하는 웹 서비스<br><sub>*Extracts academic calendar schedules from PDFs via Gemini AI and syncs to Google Calendar.*</sub> | — |
+| [AI_Assessment_Assistant](https://github.com/roughkyo/AI_Assessment_Assistant) | TypeScript · React · SQLite | Gemini API 기반 AI 서술형 평가 보조 및 채점 도우미 웹앱 (v1.1)<br><sub>*Gemini-powered descriptive assessment and grading assistant web app.*</sub> | — |
+| [aifeedback](https://github.com/roughkyo/aifeedback) | TypeScript · React · Gemini | 맞춤형 루브릭 생성과 다중 파일 일괄 채점·피드백을 지원하는 웹 애플리케이션 (AI-Feedbacker v2.0)<br><sub>*Bulk assignment evaluation and custom rubric feedback app using Gemini API.*</sub> | [Live Demo](https://aifeedback-eta.vercel.app) |
+| [school_workcare](https://github.com/roughkyo/school_workcare) | TypeScript · Next.js 16 | 광양고등학교 부서별 업무 링크를 방사형 마인드맵 캔버스로 시각화·관리하는 교내 업무 포털<br><sub>*Interactive mind-map portal for managing school department workflow links.*</sub> | — |
+| [open_workcare](https://github.com/roughkyo/open_workcare) | TypeScript · Next.js 15 | 다른 학교에서도 Fork하여 Google Sheets DB와 연동해 쓸 수 있는 부서별 업무 링크 허브 오픈소스 CMS 템플릿<br><sub>*Open-source customizable school workflow link hub template backed by Google Sheets.*</sub> | — |
+| [aitrack](https://github.com/roughkyo/aitrack) | JavaScript · React · Firebase | 2022 개정 교육과정 편제표와 Google Sheets 데이터를 연동해 학생 맞춤형 3개년 진로·이수 트랙을 추천하는 AI 로드맵 시스템<br><sub>*AI-powered personalized high-school course track recommender using Gemini and Firestore.*</sub> | — |
+| [Winter_School26](https://github.com/roughkyo/Winter_School26) | TypeScript · Next.js 16 | 2026학년도 광양고 윈터스쿨 교과·비교과 프로그램 운영 및 신청 안내 웹 사이트<br><sub>*Information and guide portal for the 2026 Winter School program.*</sub> | [Live Demo](https://winter-school26.vercel.app) |
+| [Disease-Dashboard](https://github.com/roughkyo/Disease-Dashboard) | HTML · Vanilla JS | 교내 감염병 발생 현황 입력, 법정 격리기간 자동 안내, 학급별 시각화 및 CSV 내보내기를 지원하는 단일 파일 웹 대시보드<br><sub>*Single-file school infectious disease tracking dashboard with quarantine guidance.*</sub> | — |
+| [magicarrayseat](https://github.com/roughkyo/magicarrayseat) | JavaScript · React · Apps Script | Google Sheets 명렬표·특이사항 분석과 드래그 레이아웃을 결합한 교실 스마트 자리 배치 시스템 (ClassSeat Manager Pro v3.0)<br><sub>*Smart classroom seating arrangement web app synced with Google Sheets.*</sub> | — |
+| [youtubedown](https://github.com/roughkyo/youtubedown) | Python · yt-dlp · FFmpeg | 수업 자료 준비를 위해 로컬 PC에서만 실행하는 교육용 유튜브 다운로더 웹앱 및 Windows EXE 패키지<br><sub>*Local-only educational YouTube downloader web app and Windows executable.*</sub> | [설치 안내](https://roughkyo.github.io/youtubedown/) |
+| [snaptostory](https://github.com/roughkyo/snaptostory) | TypeScript · Next.js 16 | 10장의 사진 중 최고의 순간을 선별해 이야기를 생성하는 AI 기반 스토리 제작 서비스<br><sub>*AI storytelling service that curates highlights from 10 photos into a narrative.*</sub> | — |
+| [PPT_auto_geminiAPI](https://github.com/roughkyo/PPT_auto_geminiAPI) | Python · Gemini | Gemini API로 주제별 슬라이드 콘텐츠와 이미지를 생성해 글라스모피즘 스타일 학술 PPT를 자동 제작하는 도구<br><sub>*Python automation tool generating glassmorphism academic PPTs via Gemini API.*</sub> | — |
+| [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
+
+---
+
+<a id="cat-education"></a>
+
+## 🎓 Education
+
+수업 및 학생 자습에 활용하기 위해 만든 인터랙티브 AI 개념 학습 시뮬레이터, 웹 실습 Lab, 그리고 머신러닝 실습용 데이터셋 저장소입니다.  
+*Interactive AI/ML learning labs, conceptual explainers for students, and datasets for classroom practice.*
+
+| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) | 링크 (Links) |
+|---|---|---|---|
+| [Ai_Auto_blur](https://github.com/roughkyo/Ai_Auto_blur) | JavaScript · YOLOv8n · BlazeFace | 사진 속 사람·얼굴 탐지와 신뢰도 임계값, NMS IoU, 블러·모자이크 파라미터를 직접 조절하며 원리를 배우는 웹 실습 Lab (퀴즈 포함)<br><sub>*Interactive web lab for learning object/face detection, confidence thresholds, NMS, and blurring.*</sub> | [Live Demo](https://ai-auto-blur.vercel.app) |
+| [rnn--](https://github.com/roughkyo/rnn--) | HTML · CSS · JS | 순환 신경망(RNN)의 동작 구조를 브라우저에서 직관적으로 체험할 수 있는 교육용 웹 시뮬레이션<br><sub>*Interactive browser-based educational simulation explaining Recurrent Neural Networks.*</sub> | [Live Demo](https://roughkyo.github.io/rnn--/) |
+| [attension_simul](https://github.com/roughkyo/attension_simul) | HTML · CSS · JS | 인코더·디코더부터 포지셔널 인코딩, 셀프/멀티헤드 어텐션까지 8단계로 쉽게 이해하도록 구현한 학생용 어텐션 메커니즘 설명 사이트<br><sub>*8-step interactive explainer helping students understand Transformer Attention mechanisms.*</sub> | [Live Demo](https://roughkyo.github.io/attension_simul/) |
+| [crack](https://github.com/roughkyo/crack) | Dataset (`train`/`test`) | 이미지 분류 및 컴퓨터 비전 수업용 콘크리트 균열(`Positive`/`Negative`) 실습 데이터 저장소<br><sub>*Image classification practice dataset (`train`/`test`) for computer vision lessons.*</sub> | — |
+| [penguins](https://github.com/roughkyo/penguins) | Dataset (`CSV`) | 데이터 분석·머신러닝 분류/회귀 수업 실습용 펭귄 데이터셋 (`penguins_size.csv`)<br><sub>*Palmer Penguins dataset CSV for data science and ML class exercises.*</sub> | — |
+| [food_test](https://github.com/roughkyo/food_test) | Dataset (`CSV`) | 데이터 탐색 및 전처리 수업 실습용 음식 데이터셋 (`food.csv`)<br><sub>*Food dataset CSV used for introductory data analysis exercises.*</sub> | — |
+
+---
+
+<a id="cat-simulation"></a>
+
+## 🌐 Simulation
+
+사회·도시 현상 등을 에이전트 기반 모형(ABM) 및 수치 모델로 구현하는 시뮬레이션 저장소입니다.  
+*Agent-based modeling (ABM) and computational simulation repositories.*
+
+| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) |
+|---|---|---|
+| [citysimul](https://github.com/roughkyo/citysimul) | Python · Mesa 3.x · Matplotlib | Mesa 3.x와 Schelling 모델을 응용해 인프라 시간 지연 적응과 과밀 감쇄 효과를 반영한 지방소멸 인터랙티브 에이전트 기반 시뮬레이션<br><sub>*Interactive agent-based simulation of regional depopulation built with Mesa 3.x.*</sub> |
+
+---
+
+<a id="cat-research"></a>
+
+## 🔬 Research
+
+연구 논문, 실험 코드, 정량 분석 아카이브를 위한 공간입니다.  
+*Repositories for formal research, experiments, and reproducible scientific analyses.*
+
+> 🚧 **현재 공개(Public) 연구 저장소는 준비 중입니다.** *(Public research repositories coming soon.)*
+
+---
+
+<a id="cat-practice-etc"></a>
+
+## 🧪 Practice & Etc
+
+기초 웹/프레임워크 학습 연습, 토이 테스트, 그리고 외부 저장소를 참고용으로 Fork한 아카이브입니다.  
+*Learning exercises, prototypes, and forked reference repositories.*
+
+| 저장소 (Repository) | 구분 / 기술 (Type / Stack) | 설명 (Description) |
+|---|---|---|
+| [kordoccopy](https://github.com/roughkyo/kordoccopy) | `Fork` · TypeScript | HWP, HWPX, PDF, XLSX, DOCX 문서를 Markdown으로 파싱하는 CLI 및 MCP 서버 (`kordoc` Fork)<br><sub>*Forked CLI & MCP server for parsing Korean office documents into Markdown.*</sub> |
+| [stopwar](https://github.com/roughkyo/stopwar) | `Fork` · HTML · Python | 우크라이나 전쟁 관련 뉴스 아카이빙 및 후원 안내 비영리 웹 서비스 저장소 (`Fork`)<br><sub>*Forked nonprofit web service archiving Ukraine war news and aid links.*</sub> |
+| [GPTs_leaked](https://github.com/roughkyo/GPTs_leaked) | `Fork` · Markdown | 다양한 커스텀 GPTs의 시스템 프롬프트 사례를 모아둔 아카이브 (`Fork`)<br><sub>*Forked collection of custom GPTs system prompts.*</sub> |
+| [Leaked-GPTs](https://github.com/roughkyo/Leaked-GPTs) | `Fork` · Markdown | 공개된 GPTs 프롬프트 목록 및 문서 모음 (`Fork`)<br><sub>*Forked list of public/leaked GPTs prompt examples.*</sub> |
+| [TodoList](https://github.com/roughkyo/TodoList) | HTML · Tailwind · JS | 캘린더 뷰와 `localStorage`를 활용한 날짜별 할 일 관리 웹앱 연습<br><sub>*Practice responsive TodoList web app with calendar view and localStorage.*</sub> |
+| [online_card](https://github.com/roughkyo/online_card) | PHP · Tailwind · Docker | 다크/라이트 모드와 프로필 모달을 지원하는 반응형 온라인 명함 웹사이트 연습<br><sub>*Responsive online profile card website built with PHP and Tailwind CSS.*</sub> |
+| [streamlit_test](https://github.com/roughkyo/streamlit_test) | Python · Streamlit | YouTube 썸네일 추출 및 자막 기반 Gemini 요약 기능을 테스트한 Streamlit 연습 앱<br><sub>*Streamlit practice apps for YouTube thumbnail extraction and Gemini summarization.*</sub> |
+| [K_chiken_mania](https://github.com/roughkyo/K_chiken_mania) | HTML · Tailwind · JS | 국내 주요 치킨 브랜드와 역사를 소개하는 다중 페이지 정적 웹사이트 연습<br><sub>*Multi-page static website practice showcasing Korean chicken brands.*</sub> |
+| [endgame_test](https://github.com/roughkyo/endgame_test) | JavaScript · React · Apps Script | Google Sheets 문제 은행과 랭킹을 연동한 인터랙티브 마블 퀴즈 대결 게임 테스트<br><sub>*Interactive Marvel quiz battle game prototype backed by Google Sheets.*</sub> |
+
+---
+
+<p align="center">
+  <sub>Maintained by <a href="https://github.com/roughkyo">@roughkyo</a> · Hub: <a href="https://github.com/roughkyo/home">roughkyo/home</a></sub>
+</p>
