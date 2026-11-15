@@ -1,7 +1,60 @@
 import json
+import re
 import shutil
 from datetime import datetime
 from pathlib import Path
+
+CATEGORY_SECTIONS = {
+    "Skill & MCP & Agent": {
+        "anchor": "cat-skill-mcp-agent",
+        "has_link_col": False,
+        "table_header": "| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) |"
+    },
+    "Project": {
+        "anchor": "cat-project",
+        "has_link_col": True,
+        "table_header": "| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) | 링크 (Links) |"
+    },
+    "Education": {
+        "anchor": "cat-education",
+        "has_link_col": True,
+        "table_header": "| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) | 링크 (Links) |"
+    },
+    "Simulation": {
+        "anchor": "cat-simulation",
+        "has_link_col": False,
+        "table_header": "| 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) |"
+    },
+    "Research": {
+        "anchor": "cat-research",
+        "has_link_col": False,
+        "table_header": None
+    },
+    "Practice & Etc": {
+        "anchor": "cat-practice-etc",
+        "has_link_col": False,
+        "table_header": "| 저장소 (Repository) | 구분 / 기술 (Type / Stack) | 설명 (Description) |"
+    }
+}
+
+def format_row(repo: dict, has_link_col: bool) -> str:
+    name = repo["name"]
+    url = f"https://github.com/roughkyo/{name}"
+    stack = repo.get("stack", "")
+    desc = repo.get("desc", "")
+    link = repo.get("link", "—")
+    if has_link_col:
+        return f"| [{name}]({url}) | {stack} | {desc} | {link} |\n"
+    else:
+        return f"| [{name}]({url}) | {stack} | {desc} |\n"
+
+def count_repos_in_section(section_lines: list) -> int:
+    pattern = r"\|\s*\[([^\]]+)\]\(https://github\.com/roughkyo/[^\)]+\)\s*\|"
+    count = 0
+    for line in section_lines:
+        if re.search(pattern, line):
+            count += 1
+    return count
 
 def main():
     today_dash = datetime.now().strftime("%Y-%m-%d")
@@ -29,62 +82,110 @@ def main():
     print(f"[03_update_readme] 안전 백업 생성 완료 -> {backup_path}")
 
     with open(readme_path, "r", encoding="utf-8") as f:
-        lines = f.readlines()
+        content = f.read()
 
-    new_total_count = diff_data["total_readme_count_after"]
     new_repos = diff_data.get("new_repos", [])
-    has_humanizer = any(r["name"] == "humanizer" for r in new_repos)
+    missing_repos = set(diff_data.get("missing_repos", []))
 
-    updated_lines = []
-    updated_date = False
-    updated_cat = False
-    inserted_humanizer = False
+    # 1. Remove missing repos rows
+    lines = content.splitlines(keepends=True)
+    filtered_lines = []
+    for line in lines:
+        matched_missing = False
+        for missing_name in missing_repos:
+            pattern = rf"\|\s*\[{re.escape(missing_name)}\]\(https://github\.com/roughkyo/{re.escape(missing_name)}\)\s*\|"
+            if re.search(pattern, line):
+                matched_missing = True
+                print(f"[03_update_readme] 제외/삭제된 저장소 행 제거: {missing_name}")
+                break
+        if not matched_missing:
+            filtered_lines.append(line)
 
-    humanizer_row = (
-        "| [humanizer](https://github.com/roughkyo/humanizer) | Python · Skill | "
-        "한국어 글에서 AI가 쓴 티를 지우는 다중 모드(일반/techdoc/공문) 윤문 AI 에이전트 스킬 패키지 (Claude Code·Codex·Antigravity 지원)"
-        "<br><sub>*Multi-mode Korean AI text humanizer and proofreading skill package supporting Claude Code, Codex, and Antigravity.*</sub> |\n"
-    )
+    content = "".join(filtered_lines)
 
-    for i, line in enumerate(lines):
-        # 1. Update 기준일 line
-        if line.startswith("> **기준일 / Updated:**"):
-            updated_line = f"> **기준일 / Updated:** {today_dash} · 공개(`Public`) 저장소 기준 총 **{new_total_count}개** 분류 (`home`, 프로필 설정 저장소 제외)\n"
-            updated_lines.append(updated_line)
-            updated_date = True
-            print(f"[03_update_readme] 기준일 및 총 저장소 수 갱신: {today_dash}, {new_total_count}개")
+    # 2. Group new repos by category
+    new_by_cat = {}
+    for r in new_repos:
+        cat = r.get("category", "Practice & Etc")
+        new_by_cat.setdefault(cat, []).append(r)
+
+    # 3. Insert new repos into appropriate tables
+    for cat, repos in new_by_cat.items():
+        if cat not in CATEGORY_SECTIONS:
+            continue
+        cfg = CATEGORY_SECTIONS[cat]
+        anchor = cfg["anchor"]
+        has_link = cfg["has_link_col"]
+
+        anchor_tag = f'<a id="{anchor}"></a>'
+        if anchor_tag not in content:
             continue
 
-        # 2. Update Skill & MCP & Agent row in Category table
-        if "[Skill & MCP & Agent](#cat-skill-mcp-agent)" in line and has_humanizer and not updated_cat:
-            parts = line.split("|")
-            if len(parts) >= 4:
-                parts[3] = " 6 "
-                line = "|".join(parts)
-                updated_cat = True
-                print("[03_update_readme] Skill & MCP & Agent 카테고리 수 5 -> 6 갱신")
+        parts = content.split(anchor_tag, 1)
+        before_sec = parts[0] + anchor_tag
+        sec_and_after = parts[1]
 
-        # 3. Insert humanizer row below header in Skill & MCP & Agent section
-        updated_lines.append(line)
-        if (
-            has_humanizer
-            and not inserted_humanizer
-            and line.strip() == "|---|---|---|"
-            and i > 0
-            and "주요 기술 (Stack)" in lines[i - 1]
-            and any("cat-skill-mcp-agent" in l for l in lines[max(0, i - 10):i])
-        ):
-            # Check if humanizer already exists in subsequent lines
-            has_already = any("[humanizer]" in l for l in lines)
-            if not has_already:
-                updated_lines.append(humanizer_row)
-                inserted_humanizer = True
-                print("[03_update_readme] Skill & MCP & Agent 테이블에 humanizer 행 삽입 완료")
+        # Find separator line "|---|---|...|"
+        sep_pattern = re.compile(r"(\|(?:\s*---+\s*\|)+)")
+        sep_match = sep_pattern.search(sec_and_after)
+        if not sep_match:
+            continue
+
+        insert_idx = sep_match.end()
+        if sec_and_after[insert_idx:insert_idx+1] == "\n":
+            insert_idx += 1
+
+        new_rows_str = ""
+        for repo in repos:
+            if f"[{repo['name']}](https://github.com/roughkyo/{repo['name']})" in sec_and_after:
+                continue
+            new_rows_str += format_row(repo, has_link)
+            print(f"[03_update_readme] 신규 저장소 행 추가 ({cat}): {repo['name']}")
+
+        content = before_sec + sec_and_after[:insert_idx] + new_rows_str + sec_and_after[insert_idx:]
+
+    # 4. Count repositories per section and recalculate summary
+    counts = {}
+    for cat, cfg in CATEGORY_SECTIONS.items():
+        anchor = cfg["anchor"]
+        anchor_tag = f'<a id="{anchor}"></a>'
+        if anchor_tag in content:
+            sec_part = content.split(anchor_tag)[1]
+            sec_body = sec_part.split("\n---")[0]
+            counts[cat] = count_repos_in_section(sec_body.splitlines())
+        else:
+            counts[cat] = 0
+
+    total_valid_repos = sum(counts.values())
+    print(f"[03_update_readme] 카테고리별 저장소 수 집계: {counts}, 총 {total_valid_repos}개")
+
+    # 5. Update summary table lines
+    lines = content.splitlines(keepends=True)
+    updated_lines = []
+    for line in lines:
+        updated_line = line
+        for cat, cfg in CATEGORY_SECTIONS.items():
+            link_ref = f"(#{cfg['anchor']})"
+            if link_ref in line and f"[{cat}]" in line:
+                parts = line.split("|")
+                if len(parts) >= 4:
+                    parts[3] = f" {counts[cat]} "
+                    updated_line = "|".join(parts)
+                    print(f"[03_update_readme] 요약 테이블 {cat} 갱신 -> {counts[cat]}")
+                    break
+        # Update 기준일 line
+        if updated_line.startswith("> **기준일 / Updated:**"):
+            updated_line = f"> **기준일 / Updated:** {today_dash} · 공개(`Public`) 저장소 기준 총 **{total_valid_repos}개** 분류 (`home`, 프로필 설정 저장소 제외)\n"
+            print(f"[03_update_readme] 기준일 갱신: {today_dash}, {total_valid_repos}개")
+
+        updated_lines.append(updated_line)
+
+    final_content = "".join(updated_lines)
 
     with open(readme_path, "w", encoding="utf-8") as f:
-        f.writelines(updated_lines)
+        f.write(final_content)
 
-    print("[03_update_readme] README.md 최종 업데이트 완료.")
+    print("[03_update_readme] README.md 최종 업데이트 및 무결성 반영 완료.")
 
 if __name__ == "__main__":
     main()

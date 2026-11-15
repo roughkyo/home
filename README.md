@@ -10,13 +10,13 @@
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 15 |
-| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 6 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 14 |
+| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 9 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
-| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
+| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 10 |
 
-> **기준일 / Updated:** 2026-11-15 · 공개(`Public`) 저장소 기준 총 **37개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-16 · 공개(`Public`) 저장소 기준 총 **40개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -60,7 +60,6 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [magicarrayseat](https://github.com/roughkyo/magicarrayseat) | JavaScript · React · Apps Script | Google Sheets 명렬표·특이사항 분석과 드래그 레이아웃을 결합한 교실 스마트 자리 배치 시스템 (ClassSeat Manager Pro v3.0)<br><sub>*Smart classroom seating arrangement web app synced with Google Sheets.*</sub> | — |
 | [youtubedown](https://github.com/roughkyo/youtubedown) | Python · yt-dlp · FFmpeg | 수업 자료 준비를 위해 로컬 PC에서만 실행하는 교육용 유튜브 다운로더 웹앱 및 Windows EXE 패키지<br><sub>*Local-only educational YouTube downloader web app and Windows executable.*</sub> | [설치 안내](https://roughkyo.github.io/youtubedown/) |
 | [snaptostory](https://github.com/roughkyo/snaptostory) | TypeScript · Next.js 16 | 10장의 사진 중 최고의 순간을 선별해 이야기를 생성하는 AI 기반 스토리 제작 서비스<br><sub>*AI storytelling service that curates highlights from 10 photos into a narrative.*</sub> | — |
-| [PPT_auto_geminiAPI](https://github.com/roughkyo/PPT_auto_geminiAPI) | Python · Gemini | Gemini API로 주제별 슬라이드 콘텐츠와 이미지를 생성해 글라스모피즘 스타일 학술 PPT를 자동 제작하는 도구<br><sub>*Python automation tool generating glassmorphism academic PPTs via Gemini API.*</sub> | — |
 | [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
 
 ---
@@ -74,6 +73,9 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 | 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) | 링크 (Links) |
 |---|---|---|---|
+| [AI_edu_dataset](https://github.com/roughkyo/AI_edu_dataset) | Python · Dataset | 한국교육학술정보원(KERIS 2021) AI 교육용 데이터셋 30종의 전수 검증 링크, 전처리 파이프라인, 예시 코드 및 탐색적 분석 자료집<br><sub>*Curated archive of 30 KERIS AI educational datasets with validated links, preprocessing pipelines, and exploratory analysis.*</sub> | — |
+| [arduino_circuit_simul](https://github.com/roughkyo/arduino_circuit_simul) | HTML · Three.js · JS | 아두이노 우노 R4와 브레드보드 회로의 전류·전자 흐름 및 전압강하를 입체적으로 관찰하는 인터랙티브 3D 회로 시뮬레이션 웹앱<br><sub>*Interactive 3D circuit simulation web app illustrating current/electron flows and voltage drops on Arduino Uno R4.*</sub> | [Live Demo](https://arduinocircuitsimul.vercel.app) |
+| [detectGPT](https://github.com/roughkyo/detectGPT) | HTML · Transformers.js | DetectGPT, Fast-DetectGPT, KatFishNet의 AI 생성 글 탐지 원리를 브라우저(Transformers.js)에서 직접 체험하고 실험하는 교육용 웹 Lab<br><sub>*Interactive educational web lab exploring AI-generated text detection algorithms (DetectGPT/Fast-DetectGPT) in the browser.*</sub> | [Live Demo](https://detectgpt.vercel.app) |
 | [Ai_Auto_blur](https://github.com/roughkyo/Ai_Auto_blur) | JavaScript · YOLOv8n · BlazeFace | 사진 속 사람·얼굴 탐지와 신뢰도 임계값, NMS IoU, 블러·모자이크 파라미터를 직접 조절하며 원리를 배우는 웹 실습 Lab (퀴즈 포함)<br><sub>*Interactive web lab for learning object/face detection, confidence thresholds, NMS, and blurring.*</sub> | [Live Demo](https://ai-auto-blur.vercel.app) |
 | [rnn--](https://github.com/roughkyo/rnn--) | HTML · CSS · JS | 순환 신경망(RNN)의 동작 구조를 브라우저에서 직관적으로 체험할 수 있는 교육용 웹 시뮬레이션<br><sub>*Interactive browser-based educational simulation explaining Recurrent Neural Networks.*</sub> | [Live Demo](https://roughkyo.github.io/rnn--/) |
 | [attension_simul](https://github.com/roughkyo/attension_simul) | HTML · CSS · JS | 인코더·디코더부터 포지셔널 인코딩, 셀프/멀티헤드 어텐션까지 8단계로 쉽게 이해하도록 구현한 학생용 어텐션 메커니즘 설명 사이트<br><sub>*8-step interactive explainer helping students understand Transformer Attention mechanisms.*</sub> | [Live Demo](https://roughkyo.github.io/attension_simul/) |
@@ -116,6 +118,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 | 저장소 (Repository) | 구분 / 기술 (Type / Stack) | 설명 (Description) |
 |---|---|---|
+| [arduino_circuit_sim](https://github.com/roughkyo/arduino_circuit_sim) | HTML · Three.js | 아두이노 우노 R4 및 LED 회로 3D 시뮬레이션 인터랙티브 웹 프로토타입 개발 저장소<br><sub>*Development repository and prototype for interactive 3D Arduino circuit simulation.*</sub> |
 | [kordoccopy](https://github.com/roughkyo/kordoccopy) | `Fork` · TypeScript | HWP, HWPX, PDF, XLSX, DOCX 문서를 Markdown으로 파싱하는 CLI 및 MCP 서버 (`kordoc` Fork)<br><sub>*Forked CLI & MCP server for parsing Korean office documents into Markdown.*</sub> |
 | [stopwar](https://github.com/roughkyo/stopwar) | `Fork` · HTML · Python | 우크라이나 전쟁 관련 뉴스 아카이빙 및 후원 안내 비영리 웹 서비스 저장소 (`Fork`)<br><sub>*Forked nonprofit web service archiving Ukraine war news and aid links.*</sub> |
 | [GPTs_leaked](https://github.com/roughkyo/GPTs_leaked) | `Fork` · Markdown | 다양한 커스텀 GPTs의 시스템 프롬프트 사례를 모아둔 아카이브 (`Fork`)<br><sub>*Forked collection of custom GPTs system prompts.*</sub> |
