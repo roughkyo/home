@@ -9,14 +9,14 @@
 
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
-| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 5 |
+| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
 | [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 15 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 6 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-14 · 공개(`Public`) 저장소 기준 총 **36개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-15 · 공개(`Public`) 저장소 기준 총 **37개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -29,6 +29,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 
 | 저장소 (Repository) | 주요 기술 (Stack) | 설명 (Description) |
 |---|---|---|
+| [humanizer](https://github.com/roughkyo/humanizer) | Python · Skill | 한국어 글에서 AI가 쓴 티를 지우는 다중 모드(일반/techdoc/공문) 윤문 AI 에이전트 스킬 패키지 (Claude Code·Codex·Antigravity 지원)<br><sub>*Multi-mode Korean AI text humanizer and proofreading skill package supporting Claude Code, Codex, and Antigravity.*</sub> |
 | [math_exam_hwpx](https://github.com/roughkyo/math_exam_hwpx) | Python · HWPX | 수능형 수학 문항을 일반 텍스트와 한글 네이티브 수식 개체로 분리해 변환·교정·변형 출제하는 AI 에이전트 스킬 패키지<br><sub>*AI agent skill package for authoring and converting Korean math exam items into native HWPX equations.*</sub> |
 | [pptx_Agent](https://github.com/roughkyo/pptx_Agent) | Python · Gemini | 원고(PDF/DOCX/MD/주제)를 기반으로 도형·텍스트 편집이 가능한 네이티브 PowerPoint(`.pptx`)를 제작하는 AI 에이전트 스킬 (`ppt-master` 학교 업무 커스터마이즈)<br><sub>*Agent skill for generating editable native PowerPoint decks from source documents.*</sub> |
 | [text-motion](https://github.com/roughkyo/text-motion) | Python · FFmpeg | 원본 샘플 영상·문서 소스를 바탕으로 스토리보드와 배경 음악을 구성해 텍스트 모션그래픽 MP4를 제작하는 스킬<br><sub>*Skill for producing sample-based text motion-graphic MP4 videos with storyboards and music.*</sub> |
