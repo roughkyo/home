@@ -10,13 +10,13 @@
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 14 |
-| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 9 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 18 |
+| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 10 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
-| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 10 |
+| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-16 · 공개(`Public`) 저장소 기준 총 **40개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-21 · 공개(`Public`) 저장소 기준 총 **44개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -60,6 +60,10 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [magicarrayseat](https://github.com/roughkyo/magicarrayseat) | JavaScript · React · Apps Script | Google Sheets 명렬표·특이사항 분석과 드래그 레이아웃을 결합한 교실 스마트 자리 배치 시스템 (ClassSeat Manager Pro v3.0)<br><sub>*Smart classroom seating arrangement web app synced with Google Sheets.*</sub> | — |
 | [youtubedown](https://github.com/roughkyo/youtubedown) | Python · yt-dlp · FFmpeg | 수업 자료 준비를 위해 로컬 PC에서만 실행하는 교육용 유튜브 다운로더 웹앱 및 Windows EXE 패키지<br><sub>*Local-only educational YouTube downloader web app and Windows executable.*</sub> | [설치 안내](https://roughkyo.github.io/youtubedown/) |
 | [snaptostory](https://github.com/roughkyo/snaptostory) | TypeScript · Next.js 16 | 10장의 사진 중 최고의 순간을 선별해 이야기를 생성하는 AI 기반 스토리 제작 서비스<br><sub>*AI storytelling service that curates highlights from 10 photos into a narrative.*</sub> | — |
+| [kor_uni_ranking](https://github.com/roughkyo/kor_uni_ranking) | TypeScript · React · Python | 대학알리미·OpenAlex 데이터를 기반으로 국내 대학의 연구활동과 학생지원 여건을 공시연도별로 비교하는 웹사이트 (대학 공시 레이스)<br><sub>*Web service comparing Korean universities' research and student support metrics across disclosure years.*</sub> | [Live Demo](https://kor-uni-ranking.vercel.app) |
+| [design_reference](https://github.com/roughkyo/design_reference) | HTML · CSS | 바이브코딩 및 UI 제작 시 참고할 디자인 레퍼런스 사이트 11곳을 한 화면에 정리한 벤토그리드 허브 페이지<br><sub>*Bento-grid web hub curating 11 design reference sites for UI and vibe coding.*</sub> | [Live Demo](https://designreference-git-main-yangphago.vercel.app) |
+| [digital_drawing](https://github.com/roughkyo/digital_drawing) | Python · HTML · JS | 참고 이미지를 구조 텐서 방향으로 계획한 붓 터치만으로 캔버스에 단계별 재현하는 브라우저 드로잉 웹앱<br><sub>*Browser painting app recreating a portrait solely with staged, structure-aligned brush strokes.*</sub> | [Live Demo](https://digital-drawing.vercel.app) |
+| [digital_drawing-neon-](https://github.com/roughkyo/digital_drawing-neon-) | Python · HTML · JS | 참고 이미지를 개별 붓 터치로 단계별 그려내는 브라우저 페인팅 웹앱 (네온 에디션)<br><sub>*Neon-styled browser painting app rendering a portrait through staged individual brush strokes.*</sub> | [Live Demo](https://digital-drawing-neon.vercel.app) |
 | [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
 
 ---
@@ -79,6 +83,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [Ai_Auto_blur](https://github.com/roughkyo/Ai_Auto_blur) | JavaScript · YOLOv8n · BlazeFace | 사진 속 사람·얼굴 탐지와 신뢰도 임계값, NMS IoU, 블러·모자이크 파라미터를 직접 조절하며 원리를 배우는 웹 실습 Lab (퀴즈 포함)<br><sub>*Interactive web lab for learning object/face detection, confidence thresholds, NMS, and blurring.*</sub> | [Live Demo](https://ai-auto-blur.vercel.app) |
 | [rnn--](https://github.com/roughkyo/rnn--) | HTML · CSS · JS | 순환 신경망(RNN)의 동작 구조를 브라우저에서 직관적으로 체험할 수 있는 교육용 웹 시뮬레이션<br><sub>*Interactive browser-based educational simulation explaining Recurrent Neural Networks.*</sub> | [Live Demo](https://roughkyo.github.io/rnn--/) |
 | [attension_simul](https://github.com/roughkyo/attension_simul) | HTML · CSS · JS | 인코더·디코더부터 포지셔널 인코딩, 셀프/멀티헤드 어텐션까지 8단계로 쉽게 이해하도록 구현한 학생용 어텐션 메커니즘 설명 사이트<br><sub>*8-step interactive explainer helping students understand Transformer Attention mechanisms.*</sub> | [Live Demo](https://roughkyo.github.io/attension_simul/) |
+| [backpropasimul](https://github.com/roughkyo/backpropasimul) | JavaScript · HTML · Supabase | 고등학교 인공지능·정보 수업용 순전파·역전파 실시간 시각화 및 12층 딥러닝 기울기 소실 비교 인터랙티브 웹 시뮬레이션<br><sub>*Interactive backpropagation and 12-layer gradient-vanishing web simulation for AI/CS classes.*</sub> | — |
 | [crack](https://github.com/roughkyo/crack) | Dataset (`train`/`test`) | 이미지 분류 및 컴퓨터 비전 수업용 콘크리트 균열(`Positive`/`Negative`) 실습 데이터 저장소<br><sub>*Image classification practice dataset (`train`/`test`) for computer vision lessons.*</sub> | — |
 | [penguins](https://github.com/roughkyo/penguins) | Dataset (`CSV`) | 데이터 분석·머신러닝 분류/회귀 수업 실습용 펭귄 데이터셋 (`penguins_size.csv`)<br><sub>*Palmer Penguins dataset CSV for data science and ML class exercises.*</sub> | — |
 | [food_test](https://github.com/roughkyo/food_test) | Dataset (`CSV`) | 데이터 탐색 및 전처리 수업 실습용 음식 데이터셋 (`food.csv`)<br><sub>*Food dataset CSV used for introductory data analysis exercises.*</sub> | — |
@@ -126,7 +131,6 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [TodoList](https://github.com/roughkyo/TodoList) | HTML · Tailwind · JS | 캘린더 뷰와 `localStorage`를 활용한 날짜별 할 일 관리 웹앱 연습<br><sub>*Practice responsive TodoList web app with calendar view and localStorage.*</sub> |
 | [online_card](https://github.com/roughkyo/online_card) | PHP · Tailwind · Docker | 다크/라이트 모드와 프로필 모달을 지원하는 반응형 온라인 명함 웹사이트 연습<br><sub>*Responsive online profile card website built with PHP and Tailwind CSS.*</sub> |
 | [streamlit_test](https://github.com/roughkyo/streamlit_test) | Python · Streamlit | YouTube 썸네일 추출 및 자막 기반 Gemini 요약 기능을 테스트한 Streamlit 연습 앱<br><sub>*Streamlit practice apps for YouTube thumbnail extraction and Gemini summarization.*</sub> |
-| [K_chiken_mania](https://github.com/roughkyo/K_chiken_mania) | HTML · Tailwind · JS | 국내 주요 치킨 브랜드와 역사를 소개하는 다중 페이지 정적 웹사이트 연습<br><sub>*Multi-page static website practice showcasing Korean chicken brands.*</sub> |
 | [endgame_test](https://github.com/roughkyo/endgame_test) | JavaScript · React · Apps Script | Google Sheets 문제 은행과 랭킹을 연동한 인터랙티브 마블 퀴즈 대결 게임 테스트<br><sub>*Interactive Marvel quiz battle game prototype backed by Google Sheets.*</sub> |
 
 ---
