@@ -32,8 +32,8 @@
   <text x="84" y="61" fill="#d4d4d8" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">roughkyo / YangPhago · Hub Index</text>
 
   <!-- Headline -->
-  <text x="52" y="122" fill="#fafafa" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">교육과 AI 자동화를 잇는</text>
-  <text x="52" y="168" fill="#fafafa" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">roughkyo GitHub Home</text>
+  <text x="52" y="122" fill="#fafafa" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8">AI와 교육의 접점을 만들어가는</text>
+  <text x="52" y="168" fill="#fafafa" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">YangPhago의 깃 저장소</text>
   <text x="52" y="204" fill="#a1a1aa" font-family="Pretendard, 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400">Agent Skills · Practical Web/App Projects · Interactive Education Labs · ABM Simulation</text>
 
   <!-- Stat Chips -->

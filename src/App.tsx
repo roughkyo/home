@@ -99,9 +99,9 @@ export default function App() {
         <BentoFeatures
           heading={
             <>
-              교육과 AI 자동화를 잇는
+              AI와 교육의 접점을 만들어가는
               <br />
-              roughkyo 저장소 허브
+              YangPhago의 깃 저장소
             </>
           }
           subheading="AI 에이전트 스킬, 학교·교사 지원 웹앱, 수업용 인터랙티브 실습 도구, 시뮬레이션까지 모든 공개 프로젝트를 분야별로 탐색할 수 있습니다."
