@@ -1,0 +1,838 @@
+{
+  "updatedAt": "2026-11-28",
+  "totalCount": 48,
+  "liveDemoCount": 15,
+  "forkCount": 4,
+  "categories": [
+    {
+      "id": "skill-mcp-agent",
+      "anchor": "cat-skill-mcp-agent",
+      "name": "Skill & MCP & Agent",
+      "labelKo": "에이전트 스킬 · MCP",
+      "summaryKo": "AI 코딩 에이전트 환경에서 문서·슬라이드·영상을 제작하는 스킬과 플러그인",
+      "summaryEn": "AI agent skills, plugins, and automation toolkits",
+      "accent": "#22c55e",
+      "count": 6
+    },
+    {
+      "id": "project",
+      "anchor": "cat-project",
+      "name": "Project",
+      "labelKo": "실사용 프로젝트",
+      "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
+      "summaryEn": "Production apps, school portals, and AI utilities",
+      "accent": "#38bdf8",
+      "count": 19
+    },
+    {
+      "id": "education",
+      "anchor": "cat-education",
+      "name": "Education",
+      "labelKo": "수업 · 교육 실습",
+      "summaryKo": "수업용 인터랙티브 AI 개념 시뮬레이터, 웹 실습 Lab 및 데이터셋",
+      "summaryEn": "Interactive AI learning labs, explainers, and datasets",
+      "accent": "#a78bfa",
+      "count": 13
+    },
+    {
+      "id": "simulation",
+      "anchor": "cat-simulation",
+      "name": "Simulation",
+      "labelKo": "시뮬레이션",
+      "summaryKo": "에이전트 기반 모형(ABM) 및 사회·도시 현상 수치 시뮬레이션",
+      "summaryEn": "Agent-based modeling and computational simulations",
+      "accent": "#f59e0b",
+      "count": 1
+    },
+    {
+      "id": "research",
+      "anchor": "cat-research",
+      "name": "Research",
+      "labelKo": "연구 아카이브",
+      "summaryKo": "연구 논문, 정량 분석 및 실험 코드 아카이브 (준비 중)",
+      "summaryEn": "Formal research and scientific analysis repositories",
+      "accent": "#ec4899",
+      "count": 0
+    },
+    {
+      "id": "practice-etc",
+      "anchor": "cat-practice-etc",
+      "name": "Practice & Etc",
+      "labelKo": "연습 · Fork",
+      "summaryKo": "기초 학습 연습, 프로토타입, 외부 참고용 Fork 저장소",
+      "summaryEn": "Learning exercises, prototypes, and forked references",
+      "accent": "#94a3b8",
+      "count": 9
+    }
+  ],
+  "repos": [
+    {
+      "name": "humanizer",
+      "url": "https://github.com/roughkyo/humanizer",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "Python",
+        "Skill"
+      ],
+      "isFork": false,
+      "descriptionKo": "한국어 글에서 AI가 쓴 티를 지우는 다중 모드(일반/techdoc/공문) 윤문 AI 에이전트 스킬 패키지 (Claude Code·Codex·Antigravity 지원)",
+      "descriptionEn": "Multi-mode Korean AI text humanizer and proofreading skill package supporting Claude Code, Codex, and Antigravity.",
+      "links": []
+    },
+    {
+      "name": "math_exam_hwpx",
+      "url": "https://github.com/roughkyo/math_exam_hwpx",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "Python",
+        "HWPX"
+      ],
+      "isFork": false,
+      "descriptionKo": "수능형 수학 문항을 일반 텍스트와 한글 네이티브 수식 개체로 분리해 변환·교정·변형 출제하는 AI 에이전트 스킬 패키지",
+      "descriptionEn": "AI agent skill package for authoring and converting Korean math exam items into native HWPX equations.",
+      "links": []
+    },
+    {
+      "name": "pptx_Agent",
+      "url": "https://github.com/roughkyo/pptx_Agent",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "Python",
+        "Gemini"
+      ],
+      "isFork": false,
+      "descriptionKo": "원고(PDF/DOCX/MD/주제)를 기반으로 도형·텍스트 편집이 가능한 네이티브 PowerPoint(`.pptx`)를 제작하는 AI 에이전트 스킬 (`ppt-master` 학교 업무 커스터마이즈)",
+      "descriptionEn": "Agent skill for generating editable native PowerPoint decks from source documents.",
+      "links": []
+    },
+    {
+      "name": "text-motion",
+      "url": "https://github.com/roughkyo/text-motion",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "Python",
+        "FFmpeg"
+      ],
+      "isFork": false,
+      "descriptionKo": "원본 샘플 영상·문서 소스를 바탕으로 스토리보드와 배경 음악을 구성해 텍스트 모션그래픽 MP4를 제작하는 스킬",
+      "descriptionEn": "Skill for producing sample-based text motion-graphic MP4 videos with storyboards and music.",
+      "links": []
+    },
+    {
+      "name": "Motion_Agent_all",
+      "url": "https://github.com/roughkyo/Motion_Agent_all",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "HTML",
+        "Python",
+        "Playwright"
+      ],
+      "isFork": false,
+      "descriptionKo": "수업 자료(PDF/PPTX/DOCX)에서 핵심 문구를 추출해 음악 비트에 맞춘 30초 키네틱 타이포그래피 영상(MP4)을 생성하는 Claude Code 플러그인",
+      "descriptionEn": "Claude Code plugin turning lesson materials into 30s kinetic typography videos.",
+      "links": []
+    },
+    {
+      "name": "hwpx26up",
+      "url": "https://github.com/roughkyo/hwpx26up",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "Python",
+        "HWPX"
+      ],
+      "isFork": false,
+      "descriptionKo": "한글(`.hwpx`) 공문·보고서·계획서·학생 활동지를 원본 표·테두리 서식을 유지한 채 내용만 채워 생성하는 Claude 스킬",
+      "descriptionEn": "Claude skill that fills official HWPX document and worksheet templates while preserving formatting.",
+      "links": []
+    },
+    {
+      "name": "koreacut",
+      "url": "https://github.com/roughkyo/koreacut",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Electron",
+        "TypeScript",
+        "FFmpeg"
+      ],
+      "isFork": false,
+      "descriptionKo": "Electron ASAR 정적 분석을 바탕으로 ReaCut을 한국어로 재구현한 Windows용 오프라인 멀티트랙 영상 편집기",
+      "descriptionEn": "Offline Korean video editor for Windows built with Electron and FFmpeg.",
+      "links": []
+    },
+    {
+      "name": "minwonshield_Android",
+      "url": "https://github.com/roughkyo/minwonshield_Android",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Kotlin",
+        "Android",
+        "Apps Script"
+      ],
+      "isFork": false,
+      "descriptionKo": "통화 녹음을 Gemini로 전사·분석해 Google Sheets 상담 이력을 기록하고 Google 주소록과 연동하는 민원 상담 기록 자동화 프로젝트",
+      "descriptionEn": "Android & Apps Script pipeline analyzing call recordings with Gemini into Google Sheets.",
+      "links": [
+        {
+          "label": "시리즈1",
+          "url": "https://yangphago.oopy.io/3e862b09-b72b-802b-8f94-c441d177a333"
+        },
+        {
+          "label": "시리즈2",
+          "url": "https://yangphago.oopy.io/3e962b09-b72b-8009-92e4-dcafe57c6d11"
+        }
+      ]
+    },
+    {
+      "name": "AutoCalender",
+      "url": "https://github.com/roughkyo/AutoCalender",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "React",
+        "Gemini"
+      ],
+      "isFork": false,
+      "descriptionKo": "학사력 PDF 파일에서 일정을 자동 추출하여 Google Calendar에 동기화하는 웹 서비스",
+      "descriptionEn": "Extracts academic calendar schedules from PDFs via Gemini AI and syncs to Google Calendar.",
+      "links": []
+    },
+    {
+      "name": "AI_Assessment_Assistant",
+      "url": "https://github.com/roughkyo/AI_Assessment_Assistant",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "React",
+        "SQLite"
+      ],
+      "isFork": false,
+      "descriptionKo": "Gemini API 기반 AI 서술형 평가 보조 및 채점 도우미 웹앱 (v1.1)",
+      "descriptionEn": "Gemini-powered descriptive assessment and grading assistant web app.",
+      "links": []
+    },
+    {
+      "name": "aifeedback",
+      "url": "https://github.com/roughkyo/aifeedback",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "React",
+        "Gemini"
+      ],
+      "isFork": false,
+      "descriptionKo": "맞춤형 루브릭 생성과 다중 파일 일괄 채점·피드백을 지원하는 웹 애플리케이션 (AI-Feedbacker v2.0)",
+      "descriptionEn": "Bulk assignment evaluation and custom rubric feedback app using Gemini API.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://aifeedback-eta.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "school_workcare",
+      "url": "https://github.com/roughkyo/school_workcare",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "Next.js 16"
+      ],
+      "isFork": false,
+      "descriptionKo": "광양고등학교 부서별 업무 링크를 방사형 마인드맵 캔버스로 시각화·관리하는 교내 업무 포털",
+      "descriptionEn": "Interactive mind-map portal for managing school department workflow links.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "name": "open_workcare",
+      "url": "https://github.com/roughkyo/open_workcare",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "Next.js 15"
+      ],
+      "isFork": false,
+      "descriptionKo": "다른 학교에서도 Fork하여 Google Sheets DB와 연동해 쓸 수 있는 부서별 업무 링크 허브 오픈소스 CMS 템플릿",
+      "descriptionEn": "Open-source customizable school workflow link hub template backed by Google Sheets.",
+      "links": []
+    },
+    {
+      "name": "aitrack",
+      "url": "https://github.com/roughkyo/aitrack",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "JavaScript",
+        "React",
+        "Firebase"
+      ],
+      "isFork": false,
+      "descriptionKo": "2022 개정 교육과정 편제표와 Google Sheets 데이터를 연동해 학생 맞춤형 3개년 진로·이수 트랙을 추천하는 AI 로드맵 시스템",
+      "descriptionEn": "AI-powered personalized high-school course track recommender using Gemini and Firestore.",
+      "links": []
+    },
+    {
+      "name": "Winter_School26",
+      "url": "https://github.com/roughkyo/Winter_School26",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "Next.js 16"
+      ],
+      "isFork": false,
+      "descriptionKo": "2026학년도 광양고 윈터스쿨 교과·비교과 프로그램 운영 및 신청 안내 웹 사이트",
+      "descriptionEn": "Information and guide portal for the 2026 Winter School program.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://winter-school26.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "Disease-Dashboard",
+      "url": "https://github.com/roughkyo/Disease-Dashboard",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "HTML",
+        "Vanilla JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "교내 감염병 발생 현황 입력, 법정 격리기간 자동 안내, 학급별 시각화 및 CSV 내보내기를 지원하는 단일 파일 웹 대시보드",
+      "descriptionEn": "Single-file school infectious disease tracking dashboard with quarantine guidance.",
+      "links": []
+    },
+    {
+      "name": "magicarrayseat",
+      "url": "https://github.com/roughkyo/magicarrayseat",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "JavaScript",
+        "React",
+        "Apps Script"
+      ],
+      "isFork": false,
+      "descriptionKo": "Google Sheets 명렬표·특이사항 분석과 드래그 레이아웃을 결합한 교실 스마트 자리 배치 시스템 (ClassSeat Manager Pro v3.0)",
+      "descriptionEn": "Smart classroom seating arrangement web app synced with Google Sheets.",
+      "links": []
+    },
+    {
+      "name": "youtubedown",
+      "url": "https://github.com/roughkyo/youtubedown",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Python",
+        "yt-dlp",
+        "FFmpeg"
+      ],
+      "isFork": false,
+      "descriptionKo": "수업 자료 준비를 위해 로컬 PC에서만 실행하는 교육용 유튜브 다운로더 웹앱 및 Windows EXE 패키지",
+      "descriptionEn": "Local-only educational YouTube downloader web app and Windows executable.",
+      "links": [
+        {
+          "label": "설치 안내",
+          "url": "https://roughkyo.github.io/youtubedown/"
+        }
+      ]
+    },
+    {
+      "name": "snaptostory",
+      "url": "https://github.com/roughkyo/snaptostory",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "Next.js 16"
+      ],
+      "isFork": false,
+      "descriptionKo": "10장의 사진 중 최고의 순간을 선별해 이야기를 생성하는 AI 기반 스토리 제작 서비스",
+      "descriptionEn": "AI storytelling service that curates highlights from 10 photos into a narrative.",
+      "links": []
+    },
+    {
+      "name": "kor_uni_ranking",
+      "url": "https://github.com/roughkyo/kor_uni_ranking",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "React",
+        "Python"
+      ],
+      "isFork": false,
+      "descriptionKo": "대학알리미·OpenAlex 데이터를 기반으로 국내 대학의 연구활동과 학생지원 여건을 공시연도별로 비교하는 웹사이트 (대학 공시 레이스)",
+      "descriptionEn": "Web service comparing Korean universities' research and student support metrics across disclosure years.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://kor-uni-ranking.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "design_reference",
+      "url": "https://github.com/roughkyo/design_reference",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "HTML",
+        "CSS"
+      ],
+      "isFork": false,
+      "descriptionKo": "바이브코딩 및 UI 제작 시 참고할 디자인 레퍼런스 사이트 11곳을 한 화면에 정리한 벤토그리드 허브 페이지",
+      "descriptionEn": "Bento-grid web hub curating 11 design reference sites for UI and vibe coding.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://designreference-git-main-yangphago.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "digital_drawing",
+      "url": "https://github.com/roughkyo/digital_drawing",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Python",
+        "HTML",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "참고 이미지를 구조 텐서 방향으로 계획한 붓 터치만으로 캔버스에 단계별 재현하는 브라우저 드로잉 웹앱",
+      "descriptionEn": "Browser painting app recreating a portrait solely with staged, structure-aligned brush strokes.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://digital-drawing.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "digital_drawing-neon-",
+      "url": "https://github.com/roughkyo/digital_drawing-neon-",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Python",
+        "HTML",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "참고 이미지를 개별 붓 터치로 단계별 그려내는 브라우저 페인팅 웹앱 (네온 에디션)",
+      "descriptionEn": "Neon-styled browser painting app rendering a portrait through staged individual brush strokes.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://digital-drawing-neon.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "Bidenvsblowing",
+      "url": "https://github.com/roughkyo/Bidenvsblowing",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Jupyter Notebook",
+        "TensorFlow"
+      ],
+      "isFork": false,
+      "descriptionKo": "CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류(\"바이든 vs 날리면\")해 보는 딥러닝 실험 프로젝트",
+      "descriptionEn": "Audio classification CNN experiment project using TensorFlow in Google Colab.",
+      "links": []
+    },
+    {
+      "name": "health-auto",
+      "url": "https://github.com/roughkyo/health-auto",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Python",
+        "Chromium"
+      ],
+      "isFork": false,
+      "descriptionKo": "학교 보건물품 구입 계획을 세우고 장바구니 금액을 대조해 품의 엑셀과 한글 기안문을 자동 생성하는 Windows 데스크톱 앱",
+      "descriptionEn": "Windows desktop app automating school health supply purchase planning, cart verification, and Excel/HWP procurement document generation.",
+      "links": []
+    },
+    {
+      "name": "AI_edu_dataset",
+      "url": "https://github.com/roughkyo/AI_edu_dataset",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "Python",
+        "Dataset"
+      ],
+      "isFork": false,
+      "descriptionKo": "한국교육학술정보원(KERIS 2021) AI 교육용 데이터셋 30종의 전수 검증 링크, 전처리 파이프라인, 예시 코드 및 탐색적 분석 자료집",
+      "descriptionEn": "Curated archive of 30 KERIS AI educational datasets with validated links, preprocessing pipelines, and exploratory analysis.",
+      "links": []
+    },
+    {
+      "name": "arduino_circuit_simul",
+      "url": "https://github.com/roughkyo/arduino_circuit_simul",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "HTML",
+        "Three.js",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "아두이노 우노 R4와 브레드보드 회로의 전류·전자 흐름 및 전압강하를 입체적으로 관찰하는 인터랙티브 3D 회로 시뮬레이션 웹앱",
+      "descriptionEn": "Interactive 3D circuit simulation web app illustrating current/electron flows and voltage drops on Arduino Uno R4.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://arduinocircuitsimul.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "detectGPT",
+      "url": "https://github.com/roughkyo/detectGPT",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "HTML",
+        "Transformers.js"
+      ],
+      "isFork": false,
+      "descriptionKo": "DetectGPT, Fast-DetectGPT, KatFishNet의 AI 생성 글 탐지 원리를 브라우저(Transformers.js)에서 직접 체험하고 실험하는 교육용 웹 Lab",
+      "descriptionEn": "Interactive educational web lab exploring AI-generated text detection algorithms (DetectGPT/Fast-DetectGPT) in the browser.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://detectgpt.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "Ai_Auto_blur",
+      "url": "https://github.com/roughkyo/Ai_Auto_blur",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "JavaScript",
+        "YOLOv8n",
+        "BlazeFace"
+      ],
+      "isFork": false,
+      "descriptionKo": "사진 속 사람·얼굴 탐지와 신뢰도 임계값, NMS IoU, 블러·모자이크 파라미터를 직접 조절하며 원리를 배우는 웹 실습 Lab (퀴즈 포함)",
+      "descriptionEn": "Interactive web lab for learning object/face detection, confidence thresholds, NMS, and blurring.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://ai-auto-blur.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "rnn--",
+      "url": "https://github.com/roughkyo/rnn--",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "순환 신경망(RNN)의 동작 구조를 브라우저에서 직관적으로 체험할 수 있는 교육용 웹 시뮬레이션",
+      "descriptionEn": "Interactive browser-based educational simulation explaining Recurrent Neural Networks.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://roughkyo.github.io/rnn--/"
+        }
+      ]
+    },
+    {
+      "name": "attension_simul",
+      "url": "https://github.com/roughkyo/attension_simul",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "인코더·디코더부터 포지셔널 인코딩, 셀프/멀티헤드 어텐션까지 8단계로 쉽게 이해하도록 구현한 학생용 어텐션 메커니즘 설명 사이트",
+      "descriptionEn": "8-step interactive explainer helping students understand Transformer Attention mechanisms.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://roughkyo.github.io/attension_simul/"
+        }
+      ]
+    },
+    {
+      "name": "backpropasimul",
+      "url": "https://github.com/roughkyo/backpropasimul",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "JavaScript",
+        "HTML",
+        "Supabase"
+      ],
+      "isFork": false,
+      "descriptionKo": "고등학교 인공지능·정보 수업용 순전파·역전파 실시간 시각화 및 12층 딥러닝 기울기 소실 비교 인터랙티브 웹 시뮬레이션",
+      "descriptionEn": "Interactive backpropagation and 12-layer gradient-vanishing web simulation for AI/CS classes.",
+      "links": []
+    },
+    {
+      "name": "crack",
+      "url": "https://github.com/roughkyo/crack",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "Dataset (train/test)"
+      ],
+      "isFork": false,
+      "descriptionKo": "이미지 분류 및 컴퓨터 비전 수업용 콘크리트 균열(`Positive`/`Negative`) 실습 데이터 저장소",
+      "descriptionEn": "Image classification practice dataset (`train`/`test`) for computer vision lessons.",
+      "links": []
+    },
+    {
+      "name": "penguins",
+      "url": "https://github.com/roughkyo/penguins",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "Dataset (CSV)"
+      ],
+      "isFork": false,
+      "descriptionKo": "데이터 분석·머신러닝 분류/회귀 수업 실습용 펭귄 데이터셋 (`penguins_size.csv`)",
+      "descriptionEn": "Palmer Penguins dataset CSV for data science and ML class exercises.",
+      "links": []
+    },
+    {
+      "name": "food_test",
+      "url": "https://github.com/roughkyo/food_test",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "Dataset (CSV)"
+      ],
+      "isFork": false,
+      "descriptionKo": "데이터 탐색 및 전처리 수업 실습용 음식 데이터셋 (`food.csv`)",
+      "descriptionEn": "Food dataset CSV used for introductory data analysis exercises.",
+      "links": []
+    },
+    {
+      "name": "aiLeader_lecture_sample",
+      "url": "https://github.com/roughkyo/aiLeader_lecture_sample",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "JavaScript",
+        "Gemini API"
+      ],
+      "isFork": false,
+      "descriptionKo": "2026 AI 선도교사 연수 4차시 샘플로, 원문 자료를 4단계 수준별·다문화 모드로 변환하고 집중 모드와 소크라테스식 AI 힌트를 제공하는 웹앱",
+      "descriptionEn": "Sample web app for the 2026 AI Lead Teacher training offering 4-level/multicultural reading modes, focus mode, and Socratic AI hints.",
+      "links": []
+    },
+    {
+      "name": "aiLeader_lecture_sample_supabase",
+      "url": "https://github.com/roughkyo/aiLeader_lecture_sample_supabase",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "JavaScript",
+        "Supabase",
+        "Gemini API"
+      ],
+      "isFork": false,
+      "descriptionKo": "2026 AI 선도교사 연수 5차시 샘플로, 수준별 학습자료 변환기에 학생 답안·질문 Supabase 저장과 교사용 반별 조회 기능을 더한 웹앱",
+      "descriptionEn": "Session 5 training sample extending the leveled reader app with Supabase storage for student answers/questions and a teacher review view.",
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://aileader-lecture-sample-supabase.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "vibe27-agvs",
+      "url": "https://github.com/roughkyo/vibe27-agvs",
+      "categoryId": "education",
+      "categoryName": "Education",
+      "stacks": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "2026 AI 선도교사 후속전문연수(4-6차시) 바이브코딩 실습용 프롬프트·배포 매뉴얼·빈칸 양식을 차시별로 정리한 정적 실습 안내 사이트",
+      "descriptionEn": "Static workshop guide site organizing vibe-coding prompts, deployment manuals, and interactive templates for teacher training sessions 4-6.",
+      "links": []
+    },
+    {
+      "name": "citysimul",
+      "url": "https://github.com/roughkyo/citysimul",
+      "categoryId": "simulation",
+      "categoryName": "Simulation",
+      "stacks": [
+        "Python",
+        "Mesa 3.x",
+        "Matplotlib"
+      ],
+      "isFork": false,
+      "descriptionKo": "Mesa 3.x와 Schelling 모델을 응용해 인프라 시간 지연 적응과 과밀 감쇄 효과를 반영한 지방소멸 인터랙티브 에이전트 기반 시뮬레이션",
+      "descriptionEn": "Interactive agent-based simulation of regional depopulation built with Mesa 3.x.",
+      "links": []
+    },
+    {
+      "name": "arduino_circuit_sim",
+      "url": "https://github.com/roughkyo/arduino_circuit_sim",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "HTML",
+        "Three.js"
+      ],
+      "isFork": false,
+      "descriptionKo": "아두이노 우노 R4 및 LED 회로 3D 시뮬레이션 인터랙티브 웹 프로토타입 개발 저장소",
+      "descriptionEn": "Development repository and prototype for interactive 3D Arduino circuit simulation.",
+      "links": []
+    },
+    {
+      "name": "kordoccopy",
+      "url": "https://github.com/roughkyo/kordoccopy",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "TypeScript"
+      ],
+      "isFork": true,
+      "descriptionKo": "HWP, HWPX, PDF, XLSX, DOCX 문서를 Markdown으로 파싱하는 CLI 및 MCP 서버 (`kordoc` Fork)",
+      "descriptionEn": "Forked CLI & MCP server for parsing Korean office documents into Markdown.",
+      "links": []
+    },
+    {
+      "name": "stopwar",
+      "url": "https://github.com/roughkyo/stopwar",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "HTML",
+        "Python"
+      ],
+      "isFork": true,
+      "descriptionKo": "우크라이나 전쟁 관련 뉴스 아카이빙 및 후원 안내 비영리 웹 서비스 저장소 (`Fork`)",
+      "descriptionEn": "Forked nonprofit web service archiving Ukraine war news and aid links.",
+      "links": []
+    },
+    {
+      "name": "GPTs_leaked",
+      "url": "https://github.com/roughkyo/GPTs_leaked",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "Markdown"
+      ],
+      "isFork": true,
+      "descriptionKo": "다양한 커스텀 GPTs의 시스템 프롬프트 사례를 모아둔 아카이브 (`Fork`)",
+      "descriptionEn": "Forked collection of custom GPTs system prompts.",
+      "links": []
+    },
+    {
+      "name": "Leaked-GPTs",
+      "url": "https://github.com/roughkyo/Leaked-GPTs",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "Markdown"
+      ],
+      "isFork": true,
+      "descriptionKo": "공개된 GPTs 프롬프트 목록 및 문서 모음 (`Fork`)",
+      "descriptionEn": "Forked list of public/leaked GPTs prompt examples.",
+      "links": []
+    },
+    {
+      "name": "TodoList",
+      "url": "https://github.com/roughkyo/TodoList",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "HTML",
+        "Tailwind",
+        "JS"
+      ],
+      "isFork": false,
+      "descriptionKo": "캘린더 뷰와 `localStorage`를 활용한 날짜별 할 일 관리 웹앱 연습",
+      "descriptionEn": "Practice responsive TodoList web app with calendar view and localStorage.",
+      "links": []
+    },
+    {
+      "name": "online_card",
+      "url": "https://github.com/roughkyo/online_card",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "PHP",
+        "Tailwind",
+        "Docker"
+      ],
+      "isFork": false,
+      "descriptionKo": "다크/라이트 모드와 프로필 모달을 지원하는 반응형 온라인 명함 웹사이트 연습",
+      "descriptionEn": "Responsive online profile card website built with PHP and Tailwind CSS.",
+      "links": []
+    },
+    {
+      "name": "streamlit_test",
+      "url": "https://github.com/roughkyo/streamlit_test",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "Python",
+        "Streamlit"
+      ],
+      "isFork": false,
+      "descriptionKo": "YouTube 썸네일 추출 및 자막 기반 Gemini 요약 기능을 테스트한 Streamlit 연습 앱",
+      "descriptionEn": "Streamlit practice apps for YouTube thumbnail extraction and Gemini summarization.",
+      "links": []
+    },
+    {
+      "name": "endgame_test",
+      "url": "https://github.com/roughkyo/endgame_test",
+      "categoryId": "practice-etc",
+      "categoryName": "Practice & Etc",
+      "stacks": [
+        "JavaScript",
+        "React",
+        "Apps Script"
+      ],
+      "isFork": false,
+      "descriptionKo": "Google Sheets 문제 은행과 랭킹을 연동한 인터랙티브 마블 퀴즈 대결 게임 테스트",
+      "descriptionEn": "Interactive Marvel quiz battle game prototype backed by Google Sheets.",
+      "links": []
+    }
+  ]
+}

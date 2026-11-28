@@ -1,7 +1,47 @@
+<div align="center">
+
+<a href="https://roughkyo.github.io/home/">
+  <img src="assets/hero-banner.svg" alt="roughkyo (YangPhago) GitHub Home Bento Banner" width="100%" />
+</a>
+
+<br />
+<br />
+
+<a href="https://roughkyo.github.io/home/"><img src="https://img.shields.io/badge/Live_Bento_Portal-roughkyo.github.io%2Fhome-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages Live Portal" /></a>
+<a href="https://github.com/roughkyo"><img src="https://img.shields.io/badge/Profile-@roughkyo-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
+<img src="https://img.shields.io/badge/Weekend_Auto_Sync-Sat%20%C2%B7%20Sun%2022%3A00%20KST-0ea5e9?style=for-the-badge" alt="Weekend Auto Sync" />
+
+</div>
+
+<br />
+
 # roughkyo (YangPhago) GitHub Home
 
 > **roughkyo의 Public 저장소 허브** — 교육 현장 자동화, AI 에이전트 스킬, 웹/앱 프로젝트, 수업 실습 도구, 시뮬레이션을 분야별로 정리한 인덱스 저장소입니다.  
 > *A curated hub of public repositories by **roughkyo (YangPhago)** — organized across AI Agent Skills, Projects, Education, Simulation, Research, and Practice.*
+
+<div align="center">
+  <img src="assets/category-overview.svg" alt="분야별 저장소 분포 (Category Distribution)" width="100%" />
+</div>
+
+<details>
+<summary>허브 구조 및 자동 동기화 흐름 보기 (Hub Architecture & Auto-Sync Flow)</summary>
+
+```mermaid
+flowchart LR
+    P["github.com/roughkyo<br/>(Profile README)"] --> H["roughkyo/home<br/>(Index Hub & README)"]
+    H --> G["roughkyo.github.io/home/<br/>(Interactive Bento Web Portal)"]
+    H --> C1["Skill & MCP & Agent"]
+    H --> C2["Project"]
+    H --> C3["Education"]
+    H --> C4["Simulation"]
+    H --> C5["Research"]
+    H --> C6["Practice & Etc"]
+    W["Weekend Cron Sync<br/>(Sat · Sun 22:00 KST)"] -->|Auto Classify & Push| H
+    H -->|GitHub Actions Deploy| G
+```
+
+</details>
 
 ---
 
