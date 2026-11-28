@@ -62,13 +62,19 @@ const CATEGORIES = [
   },
 ];
 
+const FORBIDDEN_URL_SUBSTRINGS = ["[REDACTED]"];
+
 function parseMarkdownLinks(cell) {
   if (!cell || cell.trim() === "—" || cell.trim() === "-") return [];
   const links = [];
   const regex = /\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/g;
   let match;
   while ((match = regex.exec(cell)) !== null) {
-    links.push({ label: match[1].trim(), url: match[2].trim() });
+    const url = match[2].trim();
+    if (FORBIDDEN_URL_SUBSTRINGS.some((sub) => url.toLowerCase().includes(sub))) {
+      continue;
+    }
+    links.push({ label: match[1].trim(), url });
   }
   return links;
 }

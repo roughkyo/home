@@ -44,7 +44,7 @@
 
     <rect x="176" y="0" width="154" height="34" rx="17" fill="#18181f" stroke="#27272a"/>
     <circle cx="194" cy="17" r="4" fill="#38bdf8"/>
-    <text x="207" y="21.5" fill="#f4f4f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="13" font-weight="600">15 Live Demos</text>
+    <text x="207" y="21.5" fill="#f4f4f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="13" font-weight="600">14 Live Demos</text>
 
     <rect x="342" y="0" width="186" height="34" rx="17" fill="#18181f" stroke="#27272a"/>
     <circle cx="360" cy="17" r="4" fill="#a78bfa"/>
