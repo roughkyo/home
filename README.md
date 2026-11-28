@@ -10,13 +10,13 @@
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 18 |
-| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 10 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 19 |
+| [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-21 · 공개(`Public`) 저장소 기준 총 **44개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-28 · 공개(`Public`) 저장소 기준 총 **48개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -65,6 +65,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [digital_drawing](https://github.com/roughkyo/digital_drawing) | Python · HTML · JS | 참고 이미지를 구조 텐서 방향으로 계획한 붓 터치만으로 캔버스에 단계별 재현하는 브라우저 드로잉 웹앱<br><sub>*Browser painting app recreating a portrait solely with staged, structure-aligned brush strokes.*</sub> | [Live Demo](https://digital-drawing.vercel.app) |
 | [digital_drawing-neon-](https://github.com/roughkyo/digital_drawing-neon-) | Python · HTML · JS | 참고 이미지를 개별 붓 터치로 단계별 그려내는 브라우저 페인팅 웹앱 (네온 에디션)<br><sub>*Neon-styled browser painting app rendering a portrait through staged individual brush strokes.*</sub> | [Live Demo](https://digital-drawing-neon.vercel.app) |
 | [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
+| [health-auto](https://github.com/roughkyo/health-auto) | Python · Chromium | 학교 보건물품 구입 계획을 세우고 장바구니 금액을 대조해 품의 엑셀과 한글 기안문을 자동 생성하는 Windows 데스크톱 앱<br><sub>*Windows desktop app automating school health supply purchase planning, cart verification, and Excel/HWP procurement document generation.*</sub> | — |
 
 ---
 
@@ -87,6 +88,9 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [crack](https://github.com/roughkyo/crack) | Dataset (`train`/`test`) | 이미지 분류 및 컴퓨터 비전 수업용 콘크리트 균열(`Positive`/`Negative`) 실습 데이터 저장소<br><sub>*Image classification practice dataset (`train`/`test`) for computer vision lessons.*</sub> | — |
 | [penguins](https://github.com/roughkyo/penguins) | Dataset (`CSV`) | 데이터 분석·머신러닝 분류/회귀 수업 실습용 펭귄 데이터셋 (`penguins_size.csv`)<br><sub>*Palmer Penguins dataset CSV for data science and ML class exercises.*</sub> | — |
 | [food_test](https://github.com/roughkyo/food_test) | Dataset (`CSV`) | 데이터 탐색 및 전처리 수업 실습용 음식 데이터셋 (`food.csv`)<br><sub>*Food dataset CSV used for introductory data analysis exercises.*</sub> | — |
+| [aiLeader_lecture_sample](https://github.com/roughkyo/aiLeader_lecture_sample) | JavaScript · Gemini API | 2026 AI 선도교사 연수 4차시 샘플로, 원문 자료를 4단계 수준별·다문화 모드로 변환하고 집중 모드와 소크라테스식 AI 힌트를 제공하는 웹앱<br><sub>*Sample web app for the 2026 AI Lead Teacher training offering 4-level/multicultural reading modes, focus mode, and Socratic AI hints.*</sub> | — |
+| [aiLeader_lecture_sample_supabase](https://github.com/roughkyo/aiLeader_lecture_sample_supabase) | JavaScript · Supabase · Gemini API | 2026 AI 선도교사 연수 5차시 샘플로, 수준별 학습자료 변환기에 학생 답안·질문 Supabase 저장과 교사용 반별 조회 기능을 더한 웹앱<br><sub>*Session 5 training sample extending the leveled reader app with Supabase storage for student answers/questions and a teacher review view.*</sub> | [Live Demo](https://aileader-lecture-sample-supabase.vercel.app) |
+| [vibe27-agvs](https://github.com/roughkyo/vibe27-agvs) | HTML · CSS · JS | 2026 AI 선도교사 후속전문연수(4-6차시) 바이브코딩 실습용 프롬프트·배포 매뉴얼·빈칸 양식을 차시별로 정리한 정적 실습 안내 사이트<br><sub>*Static workshop guide site organizing vibe-coding prompts, deployment manuals, and interactive templates for teacher training sessions 4-6.*</sub> | — |
 
 ---
 
