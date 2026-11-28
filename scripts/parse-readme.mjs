@@ -62,19 +62,16 @@ const CATEGORIES = [
   },
 ];
 
-const FORBIDDEN_URL_SUBSTRINGS = ["[REDACTED]"];
+const FORBIDDEN_LINK_REPOS = new Set(["school_workcare"]);
 
-function parseMarkdownLinks(cell) {
+function parseMarkdownLinks(cell, repoName = "") {
   if (!cell || cell.trim() === "—" || cell.trim() === "-") return [];
+  if (FORBIDDEN_LINK_REPOS.has(repoName)) return [];
   const links = [];
   const regex = /\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/g;
   let match;
   while ((match = regex.exec(cell)) !== null) {
-    const url = match[2].trim();
-    if (FORBIDDEN_URL_SUBSTRINGS.some((sub) => url.toLowerCase().includes(sub))) {
-      continue;
-    }
-    links.push({ label: match[1].trim(), url });
+    links.push({ label: match[1].trim(), url: match[2].trim() });
   }
   return links;
 }
@@ -132,7 +129,7 @@ function main() {
         const cleanStacks = stacks.filter((s) => s.toLowerCase() !== "fork");
 
         const { descriptionKo, descriptionEn } = parseDescription(cells[2] || "");
-        const links = cells.length >= 4 ? parseMarkdownLinks(cells[3]) : [];
+        const links = cells.length >= 4 ? parseMarkdownLinks(cells[3], name) : [];
 
         repos.push({
           name,

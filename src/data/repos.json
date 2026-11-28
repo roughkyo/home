@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28",
-  "totalCount": 48,
+  "updatedAt": "2026-11-29",
+  "totalCount": 47,
   "liveDemoCount": 14,
   "forkCount": 4,
   "categories": [
@@ -22,7 +22,7 @@
       "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
       "summaryEn": "Production apps, school portals, and AI utilities",
       "accent": "#38bdf8",
-      "count": 19
+      "count": 18
     },
     {
       "id": "education",
@@ -239,20 +239,6 @@
           "url": "https://aifeedback-eta.vercel.app"
         }
       ]
-    },
-    {
-      "name": "school_workcare",
-      "url": "https://github.com/roughkyo/school_workcare",
-      "categoryId": "project",
-      "categoryName": "Project",
-      "stacks": [
-        "TypeScript",
-        "Next.js 16"
-      ],
-      "isFork": false,
-      "descriptionKo": "광양고등학교 부서별 업무 링크를 방사형 마인드맵 캔버스로 시각화·관리하는 교내 업무 포털",
-      "descriptionEn": "Interactive mind-map portal for managing school department workflow links.",
-      "links": []
     },
     {
       "name": "open_workcare",

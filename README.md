@@ -50,13 +50,13 @@ flowchart LR
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 19 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 18 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-28 · 공개(`Public`) 저장소 기준 총 **48개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-29 · 공개(`Public`) 저장소 기준 총 **47개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -92,7 +92,6 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [AutoCalender](https://github.com/roughkyo/AutoCalender) | TypeScript · React · Gemini | 학사력 PDF 파일에서 일정을 자동 추출하여 Google Calendar에 동기화하는 웹 서비스<br><sub>*Extracts academic calendar schedules from PDFs via Gemini AI and syncs to Google Calendar.*</sub> | — |
 | [AI_Assessment_Assistant](https://github.com/roughkyo/AI_Assessment_Assistant) | TypeScript · React · SQLite | Gemini API 기반 AI 서술형 평가 보조 및 채점 도우미 웹앱 (v1.1)<br><sub>*Gemini-powered descriptive assessment and grading assistant web app.*</sub> | — |
 | [aifeedback](https://github.com/roughkyo/aifeedback) | TypeScript · React · Gemini | 맞춤형 루브릭 생성과 다중 파일 일괄 채점·피드백을 지원하는 웹 애플리케이션 (AI-Feedbacker v2.0)<br><sub>*Bulk assignment evaluation and custom rubric feedback app using Gemini API.*</sub> | [Live Demo](https://aifeedback-eta.vercel.app) |
-| [school_workcare](https://github.com/roughkyo/school_workcare) | TypeScript · Next.js 16 | 광양고등학교 부서별 업무 링크를 방사형 마인드맵 캔버스로 시각화·관리하는 교내 업무 포털<br><sub>*Interactive mind-map portal for managing school department workflow links.*</sub> | — |
 | [open_workcare](https://github.com/roughkyo/open_workcare) | TypeScript · Next.js 15 | 다른 학교에서도 Fork하여 Google Sheets DB와 연동해 쓸 수 있는 부서별 업무 링크 허브 오픈소스 CMS 템플릿<br><sub>*Open-source customizable school workflow link hub template backed by Google Sheets.*</sub> | — |
 | [aitrack](https://github.com/roughkyo/aitrack) | JavaScript · React · Firebase | 2022 개정 교육과정 편제표와 Google Sheets 데이터를 연동해 학생 맞춤형 3개년 진로·이수 트랙을 추천하는 AI 로드맵 시스템<br><sub>*AI-powered personalized high-school course track recommender using Gemini and Firestore.*</sub> | — |
 | [Winter_School26](https://github.com/roughkyo/Winter_School26) | TypeScript · Next.js 16 | 2026학년도 광양고 윈터스쿨 교과·비교과 프로그램 운영 및 신청 안내 웹 사이트<br><sub>*Information and guide portal for the 2026 Winter School program.*</sub> | [Live Demo](https://winter-school26.vercel.app) |

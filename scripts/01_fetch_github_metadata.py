@@ -27,6 +27,10 @@ def main():
             print(f"gh stderr: {e.stderr}", file=sys.stderr)
         sys.exit(1)
 
+    for repo in repos:
+        if repo.get("isPrivate") or repo.get("name") == "school_workcare":
+            repo["homepageUrl"] = ""
+
     print(f"[01_fetch_github_metadata] 총 {len(repos)}개 저장소 메타데이터 수집 완료.")
 
     with open(output_file, "w", encoding="utf-8") as f:
