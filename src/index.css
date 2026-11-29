@@ -14,14 +14,14 @@
 }
 
 :root {
-  --background: #fafafa;
+  --background: #ffffff;
   --foreground: #09090b;
   --card: #ffffff;
   --card-foreground: #09090b;
   --muted: #f4f4f5;
   --muted-foreground: #52525b;
   --border: #e4e4e7;
-  --accent: #22c55e;
+  --accent: #16a34a;
   --accent-foreground: #ffffff;
 }
 

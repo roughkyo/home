@@ -24,7 +24,7 @@ const FLOW_CATEGORY_IDS = [
 ];
 
 export default function App() {
-  const [dark, setDark] = React.useState(true);
+  const [dark, setDark] = React.useState(false);
   const [activeCategory, setActiveCategory] = React.useState("all");
 
   React.useEffect(() => {
