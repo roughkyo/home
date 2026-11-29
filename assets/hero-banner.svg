@@ -40,7 +40,7 @@
   <g transform="translate(52, 228)">
     <rect x="0" y="0" width="164" height="34" rx="17" fill="#18181f" stroke="#27272a"/>
     <circle cx="18" cy="17" r="4" fill="#22c55e"/>
-    <text x="31" y="21.5" fill="#f4f4f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="13" font-weight="600">47 Public Repos</text>
+    <text x="31" y="21.5" fill="#f4f4f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="13" font-weight="600">48 Public Repos</text>
 
     <rect x="176" y="0" width="154" height="34" rx="17" fill="#18181f" stroke="#27272a"/>
     <circle cx="194" cy="17" r="4" fill="#38bdf8"/>

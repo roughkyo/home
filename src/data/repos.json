@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-29",
-  "totalCount": 47,
+  "totalCount": 48,
   "liveDemoCount": 14,
   "forkCount": 4,
   "categories": [
@@ -22,7 +22,7 @@
       "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
       "summaryEn": "Production apps, school portals, and AI utilities",
       "accent": "#38bdf8",
-      "count": 18
+      "count": 19
     },
     {
       "id": "education",
@@ -456,6 +456,21 @@
       "isFork": false,
       "descriptionKo": "학교 보건물품 구입 계획을 세우고 장바구니 금액을 대조해 품의 엑셀과 한글 기안문을 자동 생성하는 Windows 데스크톱 앱",
       "descriptionEn": "Windows desktop app automating school health supply purchase planning, cart verification, and Excel/HWP procurement document generation.",
+      "links": []
+    },
+    {
+      "name": "AImeetingnote",
+      "url": "https://github.com/roughkyo/AImeetingnote",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Kotlin",
+        "Python",
+        "Gemini"
+      ],
+      "isFork": false,
+      "descriptionKo": "갤럭시 음성 녹음 종료를 감지해 Gemini API로 한국어 전체 전사와 3종 회의록(상세/기본/약식)을 생성하고 Slack 채널에 자동 게시하는 안드로이드·백엔드 자동화 시스템",
+      "descriptionEn": "Android and FastAPI automation pipeline that detects completed Galaxy voice recordings, transcribes and summarizes them in three modes via Gemini API, and posts to Slack.",
       "links": []
     },
     {

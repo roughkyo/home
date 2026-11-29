@@ -50,13 +50,13 @@ flowchart LR
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 18 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 19 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-29 · 공개(`Public`) 저장소 기준 총 **47개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-11-29 · 공개(`Public`) 저장소 기준 총 **48개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -105,6 +105,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [digital_drawing-neon-](https://github.com/roughkyo/digital_drawing-neon-) | Python · HTML · JS | 참고 이미지를 개별 붓 터치로 단계별 그려내는 브라우저 페인팅 웹앱 (네온 에디션)<br><sub>*Neon-styled browser painting app rendering a portrait through staged individual brush strokes.*</sub> | [Live Demo](https://digital-drawing-neon.vercel.app) |
 | [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
 | [health-auto](https://github.com/roughkyo/health-auto) | Python · Chromium | 학교 보건물품 구입 계획을 세우고 장바구니 금액을 대조해 품의 엑셀과 한글 기안문을 자동 생성하는 Windows 데스크톱 앱<br><sub>*Windows desktop app automating school health supply purchase planning, cart verification, and Excel/HWP procurement document generation.*</sub> | — |
+| [AImeetingnote](https://github.com/roughkyo/AImeetingnote) | Kotlin · Python · Gemini | 갤럭시 음성 녹음 종료를 감지해 Gemini API로 한국어 전체 전사와 3종 회의록(상세/기본/약식)을 생성하고 Slack 채널에 자동 게시하는 안드로이드·백엔드 자동화 시스템<br><sub>*Android and FastAPI automation pipeline that detects completed Galaxy voice recordings, transcribes and summarizes them in three modes via Gemini API, and posts to Slack.*</sub> | — |
 
 ---
 
