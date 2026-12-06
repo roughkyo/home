@@ -49,14 +49,14 @@ flowchart LR
 
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
-| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 6 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 19 |
+| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 8 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 21 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
 
-> **기준일 / Updated:** 2026-11-29 · 공개(`Public`) 저장소 기준 총 **48개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-12-06 · 공개(`Public`) 저장소 기준 총 **52개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -75,6 +75,8 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [text-motion](https://github.com/roughkyo/text-motion) | Python · FFmpeg | 원본 샘플 영상·문서 소스를 바탕으로 스토리보드와 배경 음악을 구성해 텍스트 모션그래픽 MP4를 제작하는 스킬<br><sub>*Skill for producing sample-based text motion-graphic MP4 videos with storyboards and music.*</sub> |
 | [Motion_Agent_all](https://github.com/roughkyo/Motion_Agent_all) | HTML · Python · Playwright | 수업 자료(PDF/PPTX/DOCX)에서 핵심 문구를 추출해 음악 비트에 맞춘 30초 키네틱 타이포그래피 영상(MP4)을 생성하는 Claude Code 플러그인<br><sub>*Claude Code plugin turning lesson materials into 30s kinetic typography videos.*</sub> |
 | [hwpx26up](https://github.com/roughkyo/hwpx26up) | Python · HWPX | 한글(`.hwpx`) 공문·보고서·계획서·학생 활동지를 원본 표·테두리 서식을 유지한 채 내용만 채워 생성하는 Claude 스킬<br><sub>*Claude skill that fills official HWPX document and worksheet templates while preserving formatting.*</sub> |
+| [form_dashboardauto_skill](https://github.com/roughkyo/form_dashboardauto_skill) | HTML · Apps Script · Skill | 구글 설문지 생성부터 Google Sheets 학년/반 탭 분리 및 Apps Script 실시간 분석 대시보드 배포까지 원스톱으로 구축하는 전역 AI 에이전트 스킬 (Antigravity·Claude Code·Codex 지원)<br><sub>*Cross-agent global skill automating Google Forms creation, grade/class Sheet tab separation, and Apps Script live analytics dashboards.*</sub> |
+| [subject_dashboardauto_skill](https://github.com/roughkyo/subject_dashboardauto_skill) | HTML · Apps Script · Skill | 교과서 PDF 선행 분석을 바탕으로 핵심 개념 문항·이해 수준별 분기형 꼬리물기 질문·토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 전역 AI 에이전트 스킬<br><sub>*Cross-agent global skill that analyzes textbook PDFs to build branching follow-up Google Forms, discussion prompts, and live analytics dashboards.*</sub> |
 
 ---
 
@@ -106,6 +108,8 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [Bidenvsblowing](https://github.com/roughkyo/Bidenvsblowing) | Jupyter Notebook · TensorFlow | CNN 음향 분류 모델을 활용해 음성 클립을 이진/다항 분류("바이든 vs 날리면")해 보는 딥러닝 실험 프로젝트<br><sub>*Audio classification CNN experiment project using TensorFlow in Google Colab.*</sub> | — |
 | [health-auto](https://github.com/roughkyo/health-auto) | Python · Chromium | 학교 보건물품 구입 계획을 세우고 장바구니 금액을 대조해 품의 엑셀과 한글 기안문을 자동 생성하는 Windows 데스크톱 앱<br><sub>*Windows desktop app automating school health supply purchase planning, cart verification, and Excel/HWP procurement document generation.*</sub> | — |
 | [AImeetingnote](https://github.com/roughkyo/AImeetingnote) | Kotlin · Python · Gemini | 갤럭시 음성 녹음 종료를 감지해 Gemini API로 한국어 전체 전사와 3종 회의록(상세/기본/약식)을 생성하고 Slack 채널에 자동 게시하는 안드로이드·백엔드 자동화 시스템<br><sub>*Android and FastAPI automation pipeline that detects completed Galaxy voice recordings, transcribes and summarizes them in three modes via Gemini API, and posts to Slack.*</sub> | — |
+| [form_dashboardauto](https://github.com/roughkyo/form_dashboardauto) | HTML · Apps Script · Google Forms | 구글 설문지 생성, Google Sheets 학년/반별 시트 탭 자동 분리, 리퀴드 글래스 디자인의 Apps Script 실시간 설문 분석 대시보드 배포를 자동화하는 Zero-Server 템플릿<br><sub>*Zero-server automation template for Google Forms creation, grade/class Sheet tab separation, and Liquid Glass Apps Script analytics dashboards.*</sub> | — |
+| [subject_dashboardauto](https://github.com/roughkyo/subject_dashboardauto) | HTML · Apps Script · Google Forms | 교과서 PDF·수업자료를 분석해 1차 핵심 개념 문항, 이해 수준별 분기형 꼬리물기 질문, 교과서 연계 토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 교과 전용 시스템<br><sub>*Curriculum-focused automation system analyzing textbook PDFs to generate branching follow-up Google Forms, discussion items, and live dashboards.*</sub> | — |
 
 ---
 

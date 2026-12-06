@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29",
-  "totalCount": 48,
+  "updatedAt": "2026-12-06",
+  "totalCount": 52,
   "liveDemoCount": 14,
   "forkCount": 4,
   "categories": [
@@ -12,7 +12,7 @@
       "summaryKo": "AI 코딩 에이전트 환경에서 문서·슬라이드·영상을 제작하는 스킬과 플러그인",
       "summaryEn": "AI agent skills, plugins, and automation toolkits",
       "accent": "#22c55e",
-      "count": 6
+      "count": 8
     },
     {
       "id": "project",
@@ -22,7 +22,7 @@
       "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
       "summaryEn": "Production apps, school portals, and AI utilities",
       "accent": "#38bdf8",
-      "count": 19
+      "count": 21
     },
     {
       "id": "education",
@@ -149,6 +149,36 @@
       "isFork": false,
       "descriptionKo": "한글(`.hwpx`) 공문·보고서·계획서·학생 활동지를 원본 표·테두리 서식을 유지한 채 내용만 채워 생성하는 Claude 스킬",
       "descriptionEn": "Claude skill that fills official HWPX document and worksheet templates while preserving formatting.",
+      "links": []
+    },
+    {
+      "name": "form_dashboardauto_skill",
+      "url": "https://github.com/roughkyo/form_dashboardauto_skill",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "HTML",
+        "Apps Script",
+        "Skill"
+      ],
+      "isFork": false,
+      "descriptionKo": "구글 설문지 생성부터 Google Sheets 학년/반 탭 분리 및 Apps Script 실시간 분석 대시보드 배포까지 원스톱으로 구축하는 전역 AI 에이전트 스킬 (Antigravity·Claude Code·Codex 지원)",
+      "descriptionEn": "Cross-agent global skill automating Google Forms creation, grade/class Sheet tab separation, and Apps Script live analytics dashboards.",
+      "links": []
+    },
+    {
+      "name": "subject_dashboardauto_skill",
+      "url": "https://github.com/roughkyo/subject_dashboardauto_skill",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "HTML",
+        "Apps Script",
+        "Skill"
+      ],
+      "isFork": false,
+      "descriptionKo": "교과서 PDF 선행 분석을 바탕으로 핵심 개념 문항·이해 수준별 분기형 꼬리물기 질문·토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 전역 AI 에이전트 스킬",
+      "descriptionEn": "Cross-agent global skill that analyzes textbook PDFs to build branching follow-up Google Forms, discussion prompts, and live analytics dashboards.",
       "links": []
     },
     {
@@ -471,6 +501,36 @@
       "isFork": false,
       "descriptionKo": "갤럭시 음성 녹음 종료를 감지해 Gemini API로 한국어 전체 전사와 3종 회의록(상세/기본/약식)을 생성하고 Slack 채널에 자동 게시하는 안드로이드·백엔드 자동화 시스템",
       "descriptionEn": "Android and FastAPI automation pipeline that detects completed Galaxy voice recordings, transcribes and summarizes them in three modes via Gemini API, and posts to Slack.",
+      "links": []
+    },
+    {
+      "name": "form_dashboardauto",
+      "url": "https://github.com/roughkyo/form_dashboardauto",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "HTML",
+        "Apps Script",
+        "Google Forms"
+      ],
+      "isFork": false,
+      "descriptionKo": "구글 설문지 생성, Google Sheets 학년/반별 시트 탭 자동 분리, 리퀴드 글래스 디자인의 Apps Script 실시간 설문 분석 대시보드 배포를 자동화하는 Zero-Server 템플릿",
+      "descriptionEn": "Zero-server automation template for Google Forms creation, grade/class Sheet tab separation, and Liquid Glass Apps Script analytics dashboards.",
+      "links": []
+    },
+    {
+      "name": "subject_dashboardauto",
+      "url": "https://github.com/roughkyo/subject_dashboardauto",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "HTML",
+        "Apps Script",
+        "Google Forms"
+      ],
+      "isFork": false,
+      "descriptionKo": "교과서 PDF·수업자료를 분석해 1차 핵심 개념 문항, 이해 수준별 분기형 꼬리물기 질문, 교과서 연계 토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 교과 전용 시스템",
+      "descriptionEn": "Curriculum-focused automation system analyzing textbook PDFs to generate branching follow-up Google Forms, discussion items, and live dashboards.",
       "links": []
     },
     {
