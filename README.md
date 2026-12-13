@@ -49,14 +49,14 @@ flowchart LR
 
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
-| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 8 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 21 |
+| [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 10 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 22 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
-| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 9 |
+| [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 8 |
 
-> **기준일 / Updated:** 2026-12-06 · 공개(`Public`) 저장소 기준 총 **52개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-12-13 · 공개(`Public`) 저장소 기준 총 **54개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -77,6 +77,8 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [hwpx26up](https://github.com/roughkyo/hwpx26up) | Python · HWPX | 한글(`.hwpx`) 공문·보고서·계획서·학생 활동지를 원본 표·테두리 서식을 유지한 채 내용만 채워 생성하는 Claude 스킬<br><sub>*Claude skill that fills official HWPX document and worksheet templates while preserving formatting.*</sub> |
 | [form_dashboardauto_skill](https://github.com/roughkyo/form_dashboardauto_skill) | HTML · Apps Script · Skill | 구글 설문지 생성부터 Google Sheets 학년/반 탭 분리 및 Apps Script 실시간 분석 대시보드 배포까지 원스톱으로 구축하는 전역 AI 에이전트 스킬 (Antigravity·Claude Code·Codex 지원)<br><sub>*Cross-agent global skill automating Google Forms creation, grade/class Sheet tab separation, and Apps Script live analytics dashboards.*</sub> |
 | [subject_dashboardauto_skill](https://github.com/roughkyo/subject_dashboardauto_skill) | HTML · Apps Script · Skill | 교과서 PDF 선행 분석을 바탕으로 핵심 개념 문항·이해 수준별 분기형 꼬리물기 질문·토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 전역 AI 에이전트 스킬<br><sub>*Cross-agent global skill that analyzes textbook PDFs to build branching follow-up Google Forms, discussion prompts, and live analytics dashboards.*</sub> |
+| [html_ppt_skill](https://github.com/roughkyo/html_ppt_skill) | HTML · JS · Skill | 발표·수업 화면을 PPT 대신 카운트업·도표·선 그리기·시뮬레이터 연출이 담긴 오프라인 단일 HTML 파일로 제작하는 AI 에이전트 스킬 (`motion-html-pptx`, Claude Code·Codex·Antigravity 지원)<br><sub>*Cross-agent skill that builds offline single-file motion HTML presentations as a replacement for PPT slides.*</sub> |
+| [kortigravity](https://github.com/roughkyo/kortigravity) | JavaScript · Batch | 백그라운드 상주 없이 원샷으로 실행되는 Google Antigravity 데스크톱 앱 동적 한글 패치(한영 병기·순수 한글·영문 3모드) 및 `yangphago` 테마 (MIT, 오픈소스 한글 패치 파생)<br><sub>*One-shot dynamic Korean localization patch and custom theme for the Google Antigravity desktop app, derived from open-source Korean patches.*</sub> |
 
 ---
 
@@ -110,6 +112,7 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [AImeetingnote](https://github.com/roughkyo/AImeetingnote) | Kotlin · Python · Gemini | 갤럭시 음성 녹음 종료를 감지해 Gemini API로 한국어 전체 전사와 3종 회의록(상세/기본/약식)을 생성하고 Slack 채널에 자동 게시하는 안드로이드·백엔드 자동화 시스템<br><sub>*Android and FastAPI automation pipeline that detects completed Galaxy voice recordings, transcribes and summarizes them in three modes via Gemini API, and posts to Slack.*</sub> | — |
 | [form_dashboardauto](https://github.com/roughkyo/form_dashboardauto) | HTML · Apps Script · Google Forms | 구글 설문지 생성, Google Sheets 학년/반별 시트 탭 자동 분리, 리퀴드 글래스 디자인의 Apps Script 실시간 설문 분석 대시보드 배포를 자동화하는 Zero-Server 템플릿<br><sub>*Zero-server automation template for Google Forms creation, grade/class Sheet tab separation, and Liquid Glass Apps Script analytics dashboards.*</sub> | — |
 | [subject_dashboardauto](https://github.com/roughkyo/subject_dashboardauto) | HTML · Apps Script · Google Forms | 교과서 PDF·수업자료를 분석해 1차 핵심 개념 문항, 이해 수준별 분기형 꼬리물기 질문, 교과서 연계 토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 교과 전용 시스템<br><sub>*Curriculum-focused automation system analyzing textbook PDFs to generate branching follow-up Google Forms, discussion items, and live dashboards.*</sub> | — |
+| [OnlinescholDashboard-share](https://github.com/roughkyo/OnlinescholDashboard-share) | TypeScript · Vite · Supabase | 부서별 행사·장소 신청을 한 화면에 모으고 같은 장소·시간 중복을 자동으로 막아 주는 온라인 교무실 종합 대시보드 공개 공유 템플릿 (Vercel·Supabase 무료 운영)<br><sub>*Open shareable template of an online staff-room dashboard that collects department event and venue requests and prevents booking conflicts.*</sub> | — |
 
 ---
 
@@ -178,7 +181,6 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [Leaked-GPTs](https://github.com/roughkyo/Leaked-GPTs) | `Fork` · Markdown | 공개된 GPTs 프롬프트 목록 및 문서 모음 (`Fork`)<br><sub>*Forked list of public/leaked GPTs prompt examples.*</sub> |
 | [TodoList](https://github.com/roughkyo/TodoList) | HTML · Tailwind · JS | 캘린더 뷰와 `localStorage`를 활용한 날짜별 할 일 관리 웹앱 연습<br><sub>*Practice responsive TodoList web app with calendar view and localStorage.*</sub> |
 | [online_card](https://github.com/roughkyo/online_card) | PHP · Tailwind · Docker | 다크/라이트 모드와 프로필 모달을 지원하는 반응형 온라인 명함 웹사이트 연습<br><sub>*Responsive online profile card website built with PHP and Tailwind CSS.*</sub> |
-| [streamlit_test](https://github.com/roughkyo/streamlit_test) | Python · Streamlit | YouTube 썸네일 추출 및 자막 기반 Gemini 요약 기능을 테스트한 Streamlit 연습 앱<br><sub>*Streamlit practice apps for YouTube thumbnail extraction and Gemini summarization.*</sub> |
 | [endgame_test](https://github.com/roughkyo/endgame_test) | JavaScript · React · Apps Script | Google Sheets 문제 은행과 랭킹을 연동한 인터랙티브 마블 퀴즈 대결 게임 테스트<br><sub>*Interactive Marvel quiz battle game prototype backed by Google Sheets.*</sub> |
 
 ---

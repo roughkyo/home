@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06",
-  "totalCount": 52,
+  "updatedAt": "2026-12-13",
+  "totalCount": 54,
   "liveDemoCount": 14,
   "forkCount": 4,
   "categories": [
@@ -12,7 +12,7 @@
       "summaryKo": "AI 코딩 에이전트 환경에서 문서·슬라이드·영상을 제작하는 스킬과 플러그인",
       "summaryEn": "AI agent skills, plugins, and automation toolkits",
       "accent": "#22c55e",
-      "count": 8
+      "count": 10
     },
     {
       "id": "project",
@@ -22,7 +22,7 @@
       "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
       "summaryEn": "Production apps, school portals, and AI utilities",
       "accent": "#38bdf8",
-      "count": 21
+      "count": 22
     },
     {
       "id": "education",
@@ -62,7 +62,7 @@
       "summaryKo": "기초 학습 연습, 프로토타입, 외부 참고용 Fork 저장소",
       "summaryEn": "Learning exercises, prototypes, and forked references",
       "accent": "#94a3b8",
-      "count": 9
+      "count": 8
     }
   ],
   "repos": [
@@ -179,6 +179,35 @@
       "isFork": false,
       "descriptionKo": "교과서 PDF 선행 분석을 바탕으로 핵심 개념 문항·이해 수준별 분기형 꼬리물기 질문·토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 전역 AI 에이전트 스킬",
       "descriptionEn": "Cross-agent global skill that analyzes textbook PDFs to build branching follow-up Google Forms, discussion prompts, and live analytics dashboards.",
+      "links": []
+    },
+    {
+      "name": "html_ppt_skill",
+      "url": "https://github.com/roughkyo/html_ppt_skill",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "HTML",
+        "JS",
+        "Skill"
+      ],
+      "isFork": false,
+      "descriptionKo": "발표·수업 화면을 PPT 대신 카운트업·도표·선 그리기·시뮬레이터 연출이 담긴 오프라인 단일 HTML 파일로 제작하는 AI 에이전트 스킬 (`motion-html-pptx`, Claude Code·Codex·Antigravity 지원)",
+      "descriptionEn": "Cross-agent skill that builds offline single-file motion HTML presentations as a replacement for PPT slides.",
+      "links": []
+    },
+    {
+      "name": "kortigravity",
+      "url": "https://github.com/roughkyo/kortigravity",
+      "categoryId": "skill-mcp-agent",
+      "categoryName": "Skill & MCP & Agent",
+      "stacks": [
+        "JavaScript",
+        "Batch"
+      ],
+      "isFork": false,
+      "descriptionKo": "백그라운드 상주 없이 원샷으로 실행되는 Google Antigravity 데스크톱 앱 동적 한글 패치(한영 병기·순수 한글·영문 3모드) 및 `yangphago` 테마 (MIT, 오픈소스 한글 패치 파생)",
+      "descriptionEn": "One-shot dynamic Korean localization patch and custom theme for the Google Antigravity desktop app, derived from open-source Korean patches.",
       "links": []
     },
     {
@@ -534,6 +563,21 @@
       "links": []
     },
     {
+      "name": "OnlinescholDashboard-share",
+      "url": "https://github.com/roughkyo/OnlinescholDashboard-share",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "TypeScript",
+        "Vite",
+        "Supabase"
+      ],
+      "isFork": false,
+      "descriptionKo": "부서별 행사·장소 신청을 한 화면에 모으고 같은 장소·시간 중복을 자동으로 막아 주는 온라인 교무실 종합 대시보드 공개 공유 템플릿 (Vercel·Supabase 무료 운영)",
+      "descriptionEn": "Open shareable template of an online staff-room dashboard that collects department event and venue requests and prevents booking conflicts.",
+      "links": []
+    },
+    {
       "name": "AI_edu_dataset",
       "url": "https://github.com/roughkyo/AI_edu_dataset",
       "categoryId": "education",
@@ -859,20 +903,6 @@
       "isFork": false,
       "descriptionKo": "다크/라이트 모드와 프로필 모달을 지원하는 반응형 온라인 명함 웹사이트 연습",
       "descriptionEn": "Responsive online profile card website built with PHP and Tailwind CSS.",
-      "links": []
-    },
-    {
-      "name": "streamlit_test",
-      "url": "https://github.com/roughkyo/streamlit_test",
-      "categoryId": "practice-etc",
-      "categoryName": "Practice & Etc",
-      "stacks": [
-        "Python",
-        "Streamlit"
-      ],
-      "isFork": false,
-      "descriptionKo": "YouTube 썸네일 추출 및 자막 기반 Gemini 요약 기능을 테스트한 Streamlit 연습 앱",
-      "descriptionEn": "Streamlit practice apps for YouTube thumbnail extraction and Gemini summarization.",
       "links": []
     },
     {
