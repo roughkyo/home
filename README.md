@@ -50,13 +50,13 @@ flowchart LR
 | 분야 (Category) | 설명 (Description) | 저장소 수 (Repos) |
 |---|---|---:|
 | [Skill & MCP & Agent](#cat-skill-mcp-agent) | AI 코딩 에이전트 스킬, 플러그인, 문서/영상 자동화 에이전트 패키지 | 10 |
-| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 22 |
+| [Project](#cat-project) | 학교·교육 현장 및 실생활용 웹앱, 데스크톱/안드로이드 앱, 자동화 서비스 | 24 |
 | [Education](#cat-education) | 수업 실습용 인터랙티브 웹 Lab, AI 개념 설명기(Explainer), 실습 데이터셋 | 13 |
 | [Simulation](#cat-simulation) | 에이전트 기반 모델(ABM) 및 현상 시뮬레이션 | 1 |
 | [Research](#cat-research) | 연구·학술 실험 저장소 *(현재 공개 저장소 준비 중)* | 0 |
 | [Practice & Etc](#cat-practice-etc) | 기초 연습, 토이 테스트, Fork 아카이브 저장소 | 8 |
 
-> **기준일 / Updated:** 2026-12-13 · 공개(`Public`) 저장소 기준 총 **54개** 분류 (`home`, 프로필 설정 저장소 제외)
+> **기준일 / Updated:** 2026-12-20 · 공개(`Public`) 저장소 기준 총 **56개** 분류 (`home`, 프로필 설정 저장소 제외)
 
 ---
 
@@ -113,6 +113,8 @@ Claude Code, Codex, Antigravity 등 AI 에이전트 환경에서 문서·슬라�
 | [form_dashboardauto](https://github.com/roughkyo/form_dashboardauto) | HTML · Apps Script · Google Forms | 구글 설문지 생성, Google Sheets 학년/반별 시트 탭 자동 분리, 리퀴드 글래스 디자인의 Apps Script 실시간 설문 분석 대시보드 배포를 자동화하는 Zero-Server 템플릿<br><sub>*Zero-server automation template for Google Forms creation, grade/class Sheet tab separation, and Liquid Glass Apps Script analytics dashboards.*</sub> | — |
 | [subject_dashboardauto](https://github.com/roughkyo/subject_dashboardauto) | HTML · Apps Script · Google Forms | 교과서 PDF·수업자료를 분석해 1차 핵심 개념 문항, 이해 수준별 분기형 꼬리물기 질문, 교과서 연계 토의 문제 구글 폼과 실시간 분석 대시보드를 자동 구축하는 교과 전용 시스템<br><sub>*Curriculum-focused automation system analyzing textbook PDFs to generate branching follow-up Google Forms, discussion items, and live dashboards.*</sub> | — |
 | [OnlinescholDashboard-share](https://github.com/roughkyo/OnlinescholDashboard-share) | TypeScript · Vite · Supabase | 부서별 행사·장소 신청을 한 화면에 모으고 같은 장소·시간 중복을 자동으로 막아 주는 온라인 교무실 종합 대시보드 공개 공유 템플릿 (Vercel·Supabase 무료 운영)<br><sub>*Open shareable template of an online staff-room dashboard that collects department event and venue requests and prevents booking conflicts.*</sub> | — |
+| [Teslarider-game](https://github.com/roughkyo/Teslarider-game) | Next.js · TypeScript · Three.js | 수업 발표 순서나 당첨 모둠을 정하는 카트라이더 감성의 1~32인용 3D 자동 레이스 추첨 웹앱 (8종 테마 맵·3모드 시점 전환·360도 차고 지원)<br><sub>*3D kart racing lottery web app for 1-32 participants built with Next.js, TypeScript, and Three.js.*</sub> | — |
+| [auto-classseat-open](https://github.com/roughkyo/auto-classseat-open) | JavaScript · React · Apps Script | 로그인과 제작자 서버 없이 교사 본인의 구글 시트·Apps Script(API 토큰 인증)와 연동해 고정석·단짝·앙숙 규칙 기반 자리 배치를 수행하는 공개 웹 도구 (ClassSeat Manager v3.1)<br><sub>*Serverless open-source classroom seating web app synced directly with the teacher's own Google Sheets and token-protected Apps Script.*</sub> | — |
 
 ---
 

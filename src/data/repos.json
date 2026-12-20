@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13",
-  "totalCount": 54,
+  "updatedAt": "2026-12-20",
+  "totalCount": 56,
   "liveDemoCount": 14,
   "forkCount": 4,
   "categories": [
@@ -22,7 +22,7 @@
       "summaryKo": "학교 행정·수업 지원, AI 채점, 데스크톱/모바일 앱 등 실용 서비스",
       "summaryEn": "Production apps, school portals, and AI utilities",
       "accent": "#38bdf8",
-      "count": 22
+      "count": 24
     },
     {
       "id": "education",
@@ -575,6 +575,36 @@
       "isFork": false,
       "descriptionKo": "부서별 행사·장소 신청을 한 화면에 모으고 같은 장소·시간 중복을 자동으로 막아 주는 온라인 교무실 종합 대시보드 공개 공유 템플릿 (Vercel·Supabase 무료 운영)",
       "descriptionEn": "Open shareable template of an online staff-room dashboard that collects department event and venue requests and prevents booking conflicts.",
+      "links": []
+    },
+    {
+      "name": "Teslarider-game",
+      "url": "https://github.com/roughkyo/Teslarider-game",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "Next.js",
+        "TypeScript",
+        "Three.js"
+      ],
+      "isFork": false,
+      "descriptionKo": "수업 발표 순서나 당첨 모둠을 정하는 카트라이더 감성의 1~32인용 3D 자동 레이스 추첨 웹앱 (8종 테마 맵·3모드 시점 전환·360도 차고 지원)",
+      "descriptionEn": "3D kart racing lottery web app for 1-32 participants built with Next.js, TypeScript, and Three.js.",
+      "links": []
+    },
+    {
+      "name": "auto-classseat-open",
+      "url": "https://github.com/roughkyo/auto-classseat-open",
+      "categoryId": "project",
+      "categoryName": "Project",
+      "stacks": [
+        "JavaScript",
+        "React",
+        "Apps Script"
+      ],
+      "isFork": false,
+      "descriptionKo": "로그인과 제작자 서버 없이 교사 본인의 구글 시트·Apps Script(API 토큰 인증)와 연동해 고정석·단짝·앙숙 규칙 기반 자리 배치를 수행하는 공개 웹 도구 (ClassSeat Manager v3.1)",
+      "descriptionEn": "Serverless open-source classroom seating web app synced directly with the teacher's own Google Sheets and token-protected Apps Script.",
       "links": []
     },
     {
