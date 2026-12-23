@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-24",
   "totalCount": 56,
-  "liveDemoCount": 14,
+  "liveDemoCount": 15,
   "forkCount": 4,
   "categories": [
     {
@@ -367,13 +367,13 @@
       "categoryId": "project",
       "categoryName": "Project",
       "stacks": [
-        "JavaScript",
-        "React",
-        "Apps Script"
+        "PowerShell",
+        "Excel",
+        "HTML"
       ],
       "isFork": false,
-      "descriptionKo": "Google Sheets 명렬표·특이사항 분석과 드래그 레이아웃을 결합한 교실 스마트 자리 배치 시스템 (ClassSeat Manager Pro v3.0)",
-      "descriptionEn": "Smart classroom seating arrangement web app synced with Google Sheets.",
+      "descriptionKo": "인터넷·구글 계정·설치 없이 엑셀(`학생명렬.xlsx`)과 실행 파일 더블클릭만으로 Windows에서 사용하는 오프라인 교실 자리 배치 프로그램 (ClassSeat 로컬판)",
+      "descriptionEn": "Offline Windows classroom seating app powered by local Excel spreadsheets and one-click batch launch without internet or login.",
       "links": []
     },
     {
@@ -588,9 +588,14 @@
         "Three.js"
       ],
       "isFork": false,
-      "descriptionKo": "수업 발표 순서나 당첨 모둠을 정하는 카트라이더 감성의 1~32인용 3D 자동 레이스 추첨 웹앱 (8종 테마 맵·3모드 시점 전환·360도 차고 지원)",
+      "descriptionKo": "수업 발표 순서나 당첨 모둠을 정하는 카트라이더 감성의 1~32인용 3D 자동 레이스 추첨 웹앱 (8종 테마 맵·4모드 시점 전환·슬로모션 중계 지원)",
       "descriptionEn": "3D kart racing lottery web app for 1-32 participants built with Next.js, TypeScript, and Three.js.",
-      "links": []
+      "links": [
+        {
+          "label": "Live Demo",
+          "url": "https://teslarider-game.vercel.app"
+        }
+      ]
     },
     {
       "name": "auto-classseat-open",
@@ -781,11 +786,11 @@
       "categoryName": "Education",
       "stacks": [
         "JavaScript",
-        "Gemini API"
+        "Workers AI"
       ],
       "isFork": false,
-      "descriptionKo": "2026 AI 선도교사 연수 4차시 샘플로, 원문 자료를 4단계 수준별·다문화 모드로 변환하고 집중 모드와 소크라테스식 AI 힌트를 제공하는 웹앱",
-      "descriptionEn": "Sample web app for the 2026 AI Lead Teacher training offering 4-level/multicultural reading modes, focus mode, and Socratic AI hints.",
+      "descriptionKo": "2026 AI 선도교사 연수 4차시 샘플로, 원문 학습자료를 3단계(기초·보통·심화) 수준별·언어 지원 모드로 제공하고 집중 모드·형성평가·Cloudflare Workers AI(Gemma 4) 소크라테스식 힌트를 지원하는 웹앱",
+      "descriptionEn": "Session 4 training sample web app offering 3-level adaptive reading, language support, focus mode, formative quizzes, and Cloudflare Workers AI Socratic hints.",
       "links": []
     },
     {
